@@ -136,4 +136,7 @@ module.exports = {
   'bangalore/whatsapp-for-distributors': { kw: 'WhatsApp for distributors in Bangalore',
     title: 'WhatsApp for Distributors in Bangalore',
     desc: 'Take dealer orders, share price lists and send payment reminders on WhatsApp. For Bengaluru manufacturers, wholesalers and distributors across Karnataka.' },
+  'whatsapp-business-api-yeshwanthpur': { kw: 'WhatsApp Business API near Yeshwanthpur',
+    title: 'WhatsApp Business API in Yeshwanthpur, Bangalore',
+    desc: 'WhatsApp Business API, AI chatbot and CRM set up by Prisim, minutes from Yeshwanthpur. Serving Peenya, Malleshwaram and Rajajinagar. Visit us or book a demo.' },
 };

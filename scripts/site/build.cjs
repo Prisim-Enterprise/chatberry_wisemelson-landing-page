@@ -19,7 +19,7 @@ const OFFICE = {
   phone: '097425 02964', tel: '+919742502964',
   map: 'https://www.google.com/maps/search/?api=1&query=Prisim%2C%20MSRE%20Road%2C%20Bengaluru%20560054',
 };
-const AREAS = ['Malleshwaram', 'Yeshwanthpur', 'Hebbal', 'Rajajinagar', 'Whitefield', 'Koramangala', 'HSR Layout', 'Electronic City', 'Sarjapur Road', 'Jayanagar'];
+const AREAS = ['Yeshwanthpur', 'Mathikere', 'Malleshwaram', 'Peenya', 'Rajajinagar', 'Hebbal', 'Whitefield', 'Koramangala', 'HSR Layout', 'Electronic City', 'Sarjapur Road', 'Jayanagar'];
 const ARROW = '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg>';
 const ICON = (fill = '#4169E1', dot = '#03081A') => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 7.5C9.6 7.5 4.5 12 4.5 17.6c0 2.9 1.4 5.5 3.6 7.3L7 29.5l5.2-2.4c1.2.4 2.5.6 3.8.6 6.4 0 11.5-4.5 11.5-10.1S22.4 7.5 16 7.5z" fill="${fill}"/><path d="M16.5 8c.2-3 2-5 5.5-5.5-.4 3.2-2.4 5.2-5.5 5.5z" fill="#4CAF6E"/><circle cx="11.5" cy="17.6" r="1.6" fill="${dot}"/><circle cx="16" cy="17.6" r="1.6" fill="${dot}"/><circle cx="20.5" cy="17.6" r="1.6" fill="${dot}"/></svg>`;
 
@@ -110,7 +110,7 @@ function footer() {
   </div>
   <div class="foot__legal">
     <span>© 2026 Prisim. All rights reserved.</span>
-    <div><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms of Service</a></div>
+    <div><a href="/privacy-policy/">Privacy Policy</a><a href="/terms-of-service/">Terms and Conditions</a><a href="/refund-policy/">Refund Policy</a></div>
   </div>
   <div class="foot__word" aria-hidden="true">Chatberry<span>.</span></div>
 </footer>
@@ -226,7 +226,7 @@ function localSec(slug) {
     <div class="local__grid">
       <div class="local__card rv">
         <h2 class="h-m" id="l-h">Meet the team in Bengaluru.</h2>
-        <address><b>Prisim</b>${esc(OFFICE.street)}<br>${OFFICE.city}, ${OFFICE.region} ${OFFICE.pin}</address>
+        <address><b>Prisim</b>${esc(OFFICE.street)}<br>${OFFICE.city}, ${OFFICE.region} ${OFFICE.pin}<br><small>Near Yeshwanthpur, North Bengaluru</small></address>
         <p><a href="tel:${OFFICE.tel}">${OFFICE.phone}</a> · <a href="${WA}">WhatsApp +91 81477 15267</a></p>
         <a class="arw" href="${OFFICE.map}">Get directions ${ARROW}</a>
       </div>
@@ -397,6 +397,7 @@ function compareIndex() {
 }
 
 /* ---------------- legal ---------------- */
+const LEGAL = [['Privacy Policy', '/privacy-policy/'], ['Terms and Conditions', '/terms-of-service/'], ['Cancellation and Refund Policy', '/refund-policy/']];
 function legal(file) {
   const src = fs.readFileSync(path.join(root, file), 'utf8');
   const title = ((src.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1] || '').replace(/<[^>]+>/g, '').trim();
@@ -412,7 +413,6 @@ function legal(file) {
     doc = doc.slice(0, doc.indexOf('</article>'));
   }
   const toc = [...doc.matchAll(/<h2 class="legal__group" id="([^"]+)">([^<]+)<\/h2>/g)].map(m => `<li><a href="#${m[1]}">${m[2]}</a></li>`).join('');
-  const other = file.includes('privacy') ? ['Terms of Service', '/terms-of-service/'] : ['Privacy Policy', '/privacy-policy/'];
   return head(title, desc) + `<main id="main">
   <section class="phero phero--short">
     <div class="hero__glow" aria-hidden="true"></div>
@@ -422,7 +422,7 @@ function legal(file) {
     </div>
   </section>
   <div class="doc wrap">
-    <aside class="doc__toc"><b>Policies</b><ol><li><a href="${file.includes('privacy') ? '#main' : other[1]}">Privacy Policy</a></li><li><a href="${file.includes('terms') ? '#main' : other[1]}">Terms of Service</a></li></ol>${toc ? `<b>On this page</b><ol>${toc}</ol>` : ''}</aside>
+    <aside class="doc__toc"><b>Policies</b><ol>${LEGAL.map(([n, u]) => `<li><a href="${file === u.slice(1) + 'index.html' ? '#main' : u}">${n}</a></li>`).join('')}</ol>${toc ? `<b>On this page</b><ol>${toc}</ol>` : ''}</aside>
     <article class="prose prose--legal">${doc}</article>
   </div>
 </main>
@@ -452,6 +452,6 @@ for (const slug of Object.keys(P)) { W(`${slug}/index.html`, page(slug)); n++; }
 W('blog/index.html', blogIndex(false)); W('blog/topic/whatsapp-api/index.html', blogIndex(true));
 for (const p of POSTS) W(`blog/${p.slug}/index.html`, blogPost(p));
 W('compare/index.html', compareIndex()); for (const c of COMPARE) W(`compare/${c.slug}/index.html`, comparePage(c)); W('blog/feed.xml', feed());
-for (const f of ['privacy-policy/index.html', 'terms-of-service/index.html']) W(f, legal(f));
+for (const f of ['privacy-policy/index.html', 'terms-of-service/index.html', 'refund-policy/index.html']) W(f, legal(f));
 W('coming-soon/index.html', simple('soon')); W('404.html', simple('404'));
-console.log(`built ${n} pages + blog (${POSTS.length + 2}) + compare (${COMPARE.length + 1}) + legal (2) + coming-soon + 404`);
+console.log(`built ${n} pages + blog (${POSTS.length + 2}) + compare (${COMPARE.length + 1}) + legal (3) + coming-soon + 404`);

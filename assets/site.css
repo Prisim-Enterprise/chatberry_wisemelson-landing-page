@@ -646,3 +646,4 @@ section { position: relative; }
 .prose .note { padding: 14px 18px; border-left: 2px solid var(--accent); background: var(--card); color: var(--mute); font-size: 14px; }
 @media (max-width: 980px) { .bgrid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .bgrid { grid-template-columns: 1fr; } }
+.local__card address small { display: block; margin-top: 6px; color: rgba(255,255,255,.7); font-size: 13px; }

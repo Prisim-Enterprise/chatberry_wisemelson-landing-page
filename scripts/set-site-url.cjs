@@ -37,7 +37,7 @@ const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: 'Prisim', ur
 // The office, as listed on Google Business Profile. Added to the home page and the Bengaluru pages.
 const LOCAL = { '@type': 'LocalBusiness', '@id': SITE + '/#office', name: 'Prisim', url: 'https://www.prisim.co.in/', image: SITE + '/assets/icon-512.png', telephone: '+91-97425-02964',
   address: { '@type': 'PostalAddress', streetAddress: '3rd floor, Ramachandra Arcade, No. 21, MSRE Road', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', postalCode: '560054', addressCountry: 'IN' },
-  areaServed: { '@type': 'City', name: 'Bengaluru' }, hasMap: 'https://www.google.com/maps/search/?api=1&query=Prisim%2C%20MSRE%20Road%2C%20Bengaluru%20560054',
+  areaServed: [{ '@type': 'City', name: 'Bengaluru' }, ...['Yeshwanthpur', 'Mathikere', 'Malleshwaram', 'Peenya', 'Rajajinagar'].map(n => ({ '@type': 'Place', name: n + ', Bengaluru' }))], hasMap: 'https://www.google.com/maps/search/?api=1&query=Prisim%2C%20MSRE%20Road%2C%20Bengaluru%20560054',
   parentOrganization: { '@id': SITE + '/#org' } };
 
 const today = new Date().toISOString().slice(0, 10);

@@ -7,6 +7,10 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
+    { "source": "/terms-and-conditions", "destination": "/terms-of-service/", "permanent": true },
+    { "source": "/terms-and-conditions/", "destination": "/terms-of-service/", "permanent": true },
+    { "source": "/cancellation-and-refund-policy", "destination": "/refund-policy/", "permanent": true },
+    { "source": "/cancellation-and-refund-policy/", "destination": "/refund-policy/", "permanent": true },
     { "source": "/pages/legal/:name/page", "destination": "/:name/", "permanent": true },
     { "source": "/pages/legal/:name/page.html", "destination": "/:name/", "permanent": true },
     { "source": "/pages/legal/:name/", "destination": "/:name/", "permanent": true },

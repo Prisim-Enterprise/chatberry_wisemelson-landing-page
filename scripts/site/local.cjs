@@ -29,7 +29,7 @@ P['whatsapp-business-api-bangalore'] = {
   ],
   uses: ['Real estate', 'Schools and colleges', 'Hotels and restaurants', 'Distributors', 'Clinics', 'Retail stores'],
   faq: [
-    ['Where is your office in Bangalore?', 'Prisim is at 3rd floor, Ramachandra Arcade, No. 21, MSRE Road, Bengaluru 560054. Message us on WhatsApp before you come so the right person is there.'],
+    ['Where is your office in Bangalore?', 'Prisim is at 3rd floor, Ramachandra Arcade, No. 21, MSRE Road, Bengaluru 560054. Message us on WhatsApp before you come so the right person is there. It is a short drive from Yeshwanthpur, Malleshwaram and Peenya.'],
     ['Do you help us get the WhatsApp Business API?', 'Yes. We guide you through Meta business verification, connecting your number and getting your message templates approved. Meta makes the final approval decisions.'],
     ['Can we send messages in Kannada?', 'Yes. WhatsApp message templates can be written in Kannada, Hindi, English and other languages, and you can choose the language for each customer group.'],
     ['How much does it cost?', 'There are two parts: Meta’s per-message charges for template messages, and your Chatberry plan. Message us with your monthly volume and we will send a clear quote.'],
@@ -153,6 +153,35 @@ P['bangalore/whatsapp-for-distributors'] = {
     ['Do you support businesses outside Bengaluru?', 'Yes. Your dealers can be anywhere in India, and setup can be online.'],
   ],
   rel: ['whatsapp-business-api-bangalore', 'industries/manufacturing-distribution', 'products/webviews'],
+};
+
+P['whatsapp-business-api-yeshwanthpur'] = {
+  name: 'Yeshwanthpur', local: true,
+  h1: ['WhatsApp automation', 'near Yeshwanthpur.'],
+  lede: 'Prisim’s office on MSRE Road is minutes from Yeshwanthpur. We set up the WhatsApp Business API, AI chatbots and CRM for businesses across North and West Bengaluru, with in-person demos and training.',
+  vis: 'chat', v: [['in', 'Are you near Yeshwanthpur?'], ['out', 'Yes, we’re on MSRE Road, a short drive away.'], ['in', 'Can I see a demo tomorrow?'], ['out', 'Of course. 11 am works? ✓']],
+  stmt: 'From Peenya’s factories to Yeshwanthpur’s traders and Malleshwaram’s shops, businesses in this part of the city already run on WhatsApp. We help them do it properly, with a local team that can sit with your staff.',
+  pains: [
+    ['Dealer and trader orders by message', 'Manufacturers and wholesalers get orders as WhatsApp messages and voice notes to different salespeople, and someone retypes them.'],
+    ['Enquiries after shop hours', 'Customers message in the evening and on Sundays. By the time you reply, they have bought elsewhere.'],
+    ['No one to set it up', 'Most WhatsApp tools are self-serve. You want someone nearby who can visit, explain and train your team.'],
+  ],
+  feats: [
+    ['Official WhatsApp Business API', 'A verified business number, approved templates and no risk of bans from bulk messaging on the normal app.'],
+    ['Orders, catalogues and payment reminders', 'Built for manufacturers, distributors and traders: price lists, order forms and dues reminders on WhatsApp.'],
+    ['AI chatbot and shared inbox', 'Answers customers 24×7 and passes conversations to the right person in your team.'],
+    ['Local setup and training', 'Meet us at our MSRE Road office, or we plan the setup with you and train your staff.'],
+  ],
+  steps: [['Visit or message us', 'Drop by our MSRE Road office or message us on WhatsApp.'], ['Get approved', 'We guide you through Meta verification and your first templates.'], ['Go live', 'Chatbot, inbox, CRM and campaigns set up in Chatberry, in English, Kannada or Hindi.'], ['Grow', 'Ongoing help from the same local team.']],
+  uses: ['Manufacturers', 'Wholesalers and traders', 'Retail shops', 'Clinics', 'Colleges and coaching', 'Real estate'],
+  faq: [
+    ['How far is your office from Yeshwanthpur?', 'Our office is at 3rd floor, Ramachandra Arcade, No. 21, MSRE Road, Bengaluru 560054, a short drive from Yeshwanthpur. Message us before you visit so the right person is there.'],
+    ['Do you work with businesses in Peenya and Malleshwaram?', 'Yes. We work with businesses across North and West Bengaluru, including Peenya, Malleshwaram, Rajajinagar, Mathikere and Jalahalli, and across India online.'],
+    ['Can dealers and traders order on WhatsApp?', 'Yes. Send current price lists, take orders through forms inside WhatsApp and send payment reminders automatically.'],
+    ['Can messages be in Kannada?', 'Yes. WhatsApp templates can be written in Kannada, Hindi or English, and you choose the language for each customer group.'],
+    ['How much does it cost?', 'Meta charges per template message, plus your Chatberry plan. Read our pricing guide or message us with your volume for a quote.'],
+  ],
+  rel: ['whatsapp-business-api-bangalore', 'bangalore/whatsapp-for-distributors', 'industries/manufacturing-distribution'],
 };
 
 module.exports = P;

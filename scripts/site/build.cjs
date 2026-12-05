@@ -13,6 +13,13 @@ const url = slug => '/' + slug + '/';
 const WA = 'https://wa.me/918147715267';
 const DEMO = WA + '?text=Hi%20Chatberry%2C%20I%27d%20like%20to%20book%20a%20demo.';
 const APP = 'https://app.prisim.co.in/';
+// Office details: keep these exactly the same as the Google Business Profile.
+const OFFICE = {
+  street: '3rd floor, Ramachandra Arcade, No. 21, MSRE Road', city: 'Bengaluru', region: 'Karnataka', pin: '560054',
+  phone: '097425 02964', tel: '+919742502964',
+  map: 'https://www.google.com/maps/search/?api=1&query=Prisim%2C%20MSRE%20Road%2C%20Bengaluru%20560054',
+};
+const AREAS = ['Malleshwaram', 'Yeshwanthpur', 'Hebbal', 'Rajajinagar', 'Whitefield', 'Koramangala', 'HSR Layout', 'Electronic City', 'Sarjapur Road', 'Jayanagar'];
 const ARROW = '<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11 11 3M4.5 3H11v6.5"/></svg>';
 const ICON = (fill = '#4169E1', dot = '#03081A') => `<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 7.5C9.6 7.5 4.5 12 4.5 17.6c0 2.9 1.4 5.5 3.6 7.3L7 29.5l5.2-2.4c1.2.4 2.5.6 3.8.6 6.4 0 11.5-4.5 11.5-10.1S22.4 7.5 16 7.5z" fill="${fill}"/><path d="M16.5 8c.2-3 2-5 5.5-5.5-.4 3.2-2.4 5.2-5.5 5.5z" fill="#4CAF6E"/><circle cx="11.5" cy="17.6" r="1.6" fill="${dot}"/><circle cx="16" cy="17.6" r="1.6" fill="${dot}"/><circle cx="20.5" cy="17.6" r="1.6" fill="${dot}"/></svg>`;
 
@@ -45,7 +52,7 @@ function head(title, desc, extra = '') {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 ${extra}</head>
 <body>
 <a class="sr" href="#main">Skip to content</a>
@@ -88,12 +95,15 @@ function footer() {
   const li = (g, n) => list(g).slice(0, n).map(k => `<li><a href="${url(k)}">${esc(P[k].name)}</a></li>`).join('');
   return `<footer class="foot">
   <div class="foot__grid">
-    <div class="foot__about">${brand()}<p>Every customer conversation, handled. Offered and supported by Prisim.</p></div>
+    <div class="foot__about">${brand()}<p>Every customer conversation, handled. Offered and supported by Prisim.</p>
+      <address class="foot__addr">Prisim, ${esc(OFFICE.street)}, ${OFFICE.city}, ${OFFICE.region} ${OFFICE.pin} · <a href="tel:${OFFICE.tel}">${OFFICE.phone}</a></address></div>
     <div><h4>Product</h4><ul>${li('products', 6)}</ul></div>
     <div><h4>Solutions</h4><ul>${li('solutions', 6)}</ul></div>
     <div><h4>Company</h4><ul>
       <li><a href="${url('partners')}">Partners</a></li>
       <li><a href="/blog/">Blog</a></li>
+      <li><a href="/compare/">Compare</a></li>
+      <li><a href="/whatsapp-business-api-bangalore/">Bengaluru office</a></li>
       <li><a href="${WA}">Contact us</a></li>
       <li><a href="${APP}">Sign in</a></li>
     </ul></div>
@@ -105,7 +115,7 @@ function footer() {
   <div class="foot__word" aria-hidden="true">Chatberry<span>.</span></div>
 </footer>
 <a class="wa" href="${WA}" aria-label="Chat with us on WhatsApp"><i><svg viewBox="0 0 24 24"><path d="M12 2.2A9.7 9.7 0 0 0 3.7 16.9L2.3 21.8l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1c0 1.2.9 2.4 1 2.6.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3z"/></svg></i><span>WhatsApp us</span></a>
-<script src="/assets/site.js?v=7" defer></script>
+<script src="/assets/site.js?v=8" defer></script>
 </body>
 </html>
 `;
@@ -192,6 +202,7 @@ ${pains}
   </section>
 
   ${rel ? `<section class="related wrap" aria-labelledby="r-h"><span class="lbl rv">05 / Keep exploring <em>Related</em></span><h2 class="h-m rv" id="r-h" style="margin:22px 0 34px">Works well with</h2><div class="related__grid">${rel}</div></section>` : ''}
+${d.local ? localSec(slug) : ''}
 
   <section class="end end--p" aria-labelledby="e-h">
     <div class="end__glow" aria-hidden="true"></div>
@@ -205,6 +216,28 @@ ${pains}
   </section>
 </main>
 ` + footer();
+}
+
+function localSec(slug) {
+  const pages = Object.keys(P).filter(k => P[k].local && k !== slug);
+  return `
+  <section class="local wrap" aria-labelledby="l-h">
+    <span class="lbl rv">Visit us <em>Bengaluru</em></span>
+    <div class="local__grid">
+      <div class="local__card rv">
+        <h2 class="h-m" id="l-h">Meet the team in Bengaluru.</h2>
+        <address><b>Prisim</b>${esc(OFFICE.street)}<br>${OFFICE.city}, ${OFFICE.region} ${OFFICE.pin}</address>
+        <p><a href="tel:${OFFICE.tel}">${OFFICE.phone}</a> · <a href="${WA}">WhatsApp +91 81477 15267</a></p>
+        <a class="arw" href="${OFFICE.map}">Get directions ${ARROW}</a>
+      </div>
+      <div class="local__side rv d1">
+        <h3>Serving businesses across Bengaluru</h3>
+        <div class="uses">${AREAS.map(a => `<span>${a}</span>`).join('')}</div>
+        <h3>WhatsApp for Bengaluru businesses</h3>
+        <ul>${pages.map(k => `<li><a href="${url(k)}">${esc(SEO[k] ? SEO[k].title : P[k].name)}</a></li>`).join('')}</ul>
+      </div>
+    </div>
+  </section>`;
 }
 
 /* ---------------- blog ---------------- */
@@ -256,8 +289,12 @@ const POST = {
 <h2 id="next">Your next step</h2>
 <p>Pick one journey from the list above and set it up this week. When you’re ready to try it on your own number, <a href="${APP}">get started with Chatberry</a> or <a href="${DEMO}">book a demo on WhatsApp</a> and we’ll help you build it.</p>`,
 };
+const { posts: NEW_POSTS, compare: COMPARE } = require('./posts.cjs')({ APP, DEMO, WA });
+const POSTS = [...NEW_POSTS, POST].sort((a, b) => b.date.localeCompare(a.date));
 function blogIndex(topic) {
-  const card = `<a class="bcard rv" href="/blog/${POST.slug}/"><div class="bcard__img" aria-hidden="true"><span>WhatsApp</span>${ICON('#fff', '#4169E1')}</div><div class="bcard__body"><span class="lbl">WhatsApp automation <em>Latest</em></span><h2>${esc(POST.title)}</h2><p>${esc(POST.desc)}</p><small>Chatberry Team · ${POST.dateH} · ${POST.read}</small><span class="arw">Read article ${ARROW}</span></div></a>`;
+  const [top, ...rest] = POSTS;
+  const card = `<a class="bcard rv" href="/blog/${top.slug}/"><div class="bcard__img" aria-hidden="true"><span>WhatsApp</span>${ICON('#fff', '#4169E1')}</div><div class="bcard__body"><span class="lbl">WhatsApp automation <em>Latest</em></span><h2>${esc(top.title)}</h2><p>${esc(top.desc)}</p><small>Chatberry Team · ${top.dateH} · ${top.read}</small><span class="arw">Read article ${ARROW}</span></div></a>
+    <div class="bgrid">${rest.map((p, i) => `<a class="bmini rv d${i % 3}" href="/blog/${p.slug}/"><small>${p.dateH} · ${p.read}</small><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p><span class="arw">Read ${ARROW}</span></a>`).join('')}</div>`;
   const t = topic ? 'WhatsApp automation articles' : 'Blog';
   return head(topic ? 'WhatsApp Automation Articles' : 'WhatsApp Automation Blog', topic ? 'Every Chatberry article on WhatsApp automation: templates, chatbots, campaigns and the WhatsApp Business API, explained for growing Indian businesses.' : 'Practical guides on WhatsApp marketing, AI chatbots and automation for growing businesses in India, written by the Chatberry team at Prisim.', `<link rel="alternate" type="application/rss+xml" title="Chatberry Blog" href="/blog/feed.xml">\n`) + `<main id="main">
   <section class="phero phero--short">
@@ -268,14 +305,13 @@ function blogIndex(topic) {
     </div>
   </section>
   <section class="blist wrap" aria-label="${esc(t)}">
-    <div class="chipsnav rv"><a href="/blog/"${topic ? '' : ' aria-current="page"'}>All <span>1</span></a><a href="/blog/topic/whatsapp-api/"${topic ? ' aria-current="page"' : ''}>WhatsApp automation <span>1</span></a></div>
+    <div class="chipsnav rv"><a href="/blog/"${topic ? '' : ' aria-current="page"'}>All <span>${POSTS.length}</span></a><a href="/blog/topic/whatsapp-api/"${topic ? ' aria-current="page"' : ''}>WhatsApp automation <span>${POSTS.length}</span></a><a href="/compare/">Comparisons <span>${COMPARE.length}</span></a></div>
     ${card}
-    <p class="blist__more rv">More articles coming soon.</p>
   </section>
 </main>
 ` + footer();
 }
-function blogPost() {
+function blogPost(POST) {
   const toc = [...POST.body.matchAll(/<h2 id="([^"]+)">([^<]+)<\/h2>/g)].map(m => `<li><a href="#${m[1]}">${m[2]}</a></li>`).join('');
   return head(POST.seoTitle, POST.desc) + `<main id="main">
   <section class="phero phero--short phero--post">
@@ -306,17 +342,58 @@ function feed() {
     <link>/blog/</link>
     <description>Practical guides on WhatsApp, AI and automation for growing businesses.</description>
     <language>en-in</language>
-    <item>
+${POSTS.map(POST => `    <item>
       <title>${esc(POST.title)}</title>
       <link>/blog/${POST.slug}/</link>
       <guid>/blog/${POST.slug}/</guid>
       <pubDate>${new Date(POST.date + 'T09:00:00+05:30').toUTCString()}</pubDate>
       <description>${esc(POST.desc)}</description>
       <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[${POST.body}]]></content:encoded>
-    </item>
+    </item>`).join('\n')}
   </channel>
 </rss>
 `;
+}
+
+/* ---------------- comparison pages ---------------- */
+function comparePage(c) {
+  const toc = [...c.body.matchAll(/<h2 id="([^"]+)">([^<]+)<\/h2>/g)].map(m => `<li><a href="#${m[1]}">${m[2]}</a></li>`).join('');
+  return head(c.seoTitle, c.desc) + `<main id="main">
+  <section class="phero phero--short phero--post">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="phero__copy">
+      <span class="lbl rv"><a href="/compare/">Compare</a> <em>WhatsApp tools</em></span>
+      <h1 class="h-l rv">${esc(c.title)}</h1>
+      <p class="rv d1 meta">Chatberry Team · Updated December 2026</p>
+    </div>
+  </section>
+  <div class="doc wrap">
+    <aside class="doc__toc"><b>On this page</b><ol>${toc}</ol><b>Other comparisons</b><ol>${COMPARE.filter(x => x !== c).map(x => `<li><a href="/compare/${x.slug}/">${esc(x.title)}</a></li>`).join('')}</ol></aside>
+    <article class="prose rv">${c.body}</article>
+  </div>
+  <section class="end end--p" aria-labelledby="e-h">
+    <div class="end__glow" aria-hidden="true"></div>
+    <h2 id="e-h"><span class="ln"><span>See it yourself.</span></span></h2>
+    <div class="end__btns rv d1"><a class="mag" data-mag href="${DEMO}">Book a demo<br>on WhatsApp</a><a class="mag mag--ghost" data-mag href="${APP}">Start<br>for free</a></div>
+  </section>
+</main>
+` + footer();
+}
+function compareIndex() {
+  return head('Compare WhatsApp Business Tools', 'Compare Chatberry with Wati, AiSensy and Interakt: what each WhatsApp Business API platform offers, the questions to ask, and how to choose the right one.') + `<main id="main">
+  <section class="phero phero--short">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="phero__copy">
+      <h1 class="h-xl h-xl--p"><span class="lbl rv h1kw">Compare <em>WhatsApp Business API tools</em></span><span class="ln"><span>Choosing a</span></span><span class="ln"><span>WhatsApp platform?</span></span></h1>
+      <p class="rv d2">Honest comparisons of Chatberry with other WhatsApp Business API platforms: what is the same, what is different and what to ask before you choose.</p>
+    </div>
+  </section>
+  <section class="blist wrap" aria-label="Comparisons">
+    <div class="bgrid">${COMPARE.map((c, i) => `<a class="bmini rv d${i % 3}" href="/compare/${c.slug}/"><small>Comparison</small><h3>${esc(c.title)}</h3><p>${esc(c.desc)}</p><span class="arw">Read ${ARROW}</span></a>`).join('')}</div>
+    <p class="blist__more rv">Not sure what to look for? Read <a href="/blog/whatsapp-business-api-pricing-india/">how WhatsApp Business API pricing works in India</a>.</p>
+  </section>
+</main>
+` + footer();
 }
 
 /* ---------------- legal ---------------- */
@@ -373,7 +450,8 @@ function simple(kind) {
 let n = 0;
 for (const slug of Object.keys(P)) { W(`${slug}/index.html`, page(slug)); n++; }
 W('blog/index.html', blogIndex(false)); W('blog/topic/whatsapp-api/index.html', blogIndex(true));
-W(`blog/${POST.slug}/index.html`, blogPost()); W('blog/feed.xml', feed());
+for (const p of POSTS) W(`blog/${p.slug}/index.html`, blogPost(p));
+W('compare/index.html', compareIndex()); for (const c of COMPARE) W(`compare/${c.slug}/index.html`, comparePage(c)); W('blog/feed.xml', feed());
 for (const f of ['privacy-policy/index.html', 'terms-of-service/index.html']) W(f, legal(f));
 W('coming-soon/index.html', simple('soon')); W('404.html', simple('404'));
-console.log(`built ${n} pages + blog (3) + legal (2) + coming-soon + 404`);
+console.log(`built ${n} pages + blog (${POSTS.length + 2}) + compare (${COMPARE.length + 1}) + legal (2) + coming-soon + 404`);

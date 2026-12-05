@@ -34,6 +34,12 @@ const text = s => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&rs
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
 const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: 'Prisim', url: 'https://www.prisim.co.in/', logo: SITE + '/assets/icon-512.png', contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: '+91-81477-15267', url: WA, availableLanguage: ['en', 'hi'] } };
 
+// The office, as listed on Google Business Profile. Added to the home page and the Bengaluru pages.
+const LOCAL = { '@type': 'LocalBusiness', '@id': SITE + '/#office', name: 'Prisim', url: 'https://www.prisim.co.in/', image: SITE + '/assets/icon-512.png', telephone: '+91-97425-02964',
+  address: { '@type': 'PostalAddress', streetAddress: '3rd floor, Ramachandra Arcade, No. 21, MSRE Road', addressLocality: 'Bengaluru', addressRegion: 'Karnataka', postalCode: '560054', addressCountry: 'IN' },
+  areaServed: { '@type': 'City', name: 'Bengaluru' }, hasMap: 'https://www.google.com/maps/search/?api=1&query=Prisim%2C%20MSRE%20Road%2C%20Bengaluru%20560054',
+  parentOrganization: { '@id': SITE + '/#org' } };
+
 const today = new Date().toISOString().slice(0, 10);
 const listed = [];
 for (const rel of pages) {
@@ -61,17 +67,19 @@ for (const rel of pages) {
   } else {
     const parts = route.split('/').filter(Boolean);
     const crumbs = [{ name: 'Home', url: SITE + '/' }];
-    const label = { products: 'Products', solutions: 'Solutions', industries: 'Industries', blog: 'Blog', topic: 'Topics' };
+    const label = { products: 'Products', solutions: 'Solutions', industries: 'Industries', blog: 'Blog', topic: 'Topics', compare: 'Compare' };
     let acc = '';
     parts.forEach((p, i) => {
       acc += '/' + p;
       const last = i === parts.length - 1;
       // group folders (products, solutions, industries, topic) have no page of their own
-      if (!last && !['blog'].includes(p)) return;
+      if (!last && !['blog', 'compare'].includes(p)) return;
       crumbs.push({ name: last ? name : (label[p] || p), url: SITE + acc + '/' });
     });
     data.push({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: crumbs.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, item: c.url })) });
   }
+
+  if (route === '/' || /class="local wrap"/.test(s)) data.push({ '@context': 'https://schema.org', ...LOCAL });
 
   const faqs = [...s.matchAll(/<details><summary>([\s\S]*?)<i><\/i><\/summary><p>([\s\S]*?)<\/p><\/details>/g)];
   if (faqs.length) data.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map(m => ({ '@type': 'Question', name: text(m[1]), acceptedAnswer: { '@type': 'Answer', text: text(m[2]) } })) });

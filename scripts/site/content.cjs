@@ -545,7 +545,7 @@ P['solutions/media-library'] = {
     ['Stays organised', 'Keep media tidy as your content grows.'],
   ],
   steps: [['Upload', 'Add images, videos and documents.'], ['Organise', 'Keep them easy to find.'], ['Reuse', 'Insert them wherever you need.']],
-  faq: [['What file types can I store?', 'Images, videos and documents.'], ['Can AI create images?', 'Yes. Describe what you need and generate it.'], ['Can my team share media?', 'Yes. The library is shared across your workspace.']],
+  faq: [['What file types can I store?', 'Images, videos and documents.'], ['Can AI create images?', 'Yes. Describe what you need and generate it.'], ['Can my team share media?', 'Yes. The library is shared across your workspace.'], ['Can I use library files in WhatsApp campaigns?', 'Yes. Pick images, videos and documents from the library when you build templates, campaigns and quick replies, so everyone uses the latest approved version.'], ['Can I organise media by campaign or product?', 'Yes. Use folders and tags to group files by campaign, product, season or team, and search to find them quickly.'], ['Are AI images on brand?', 'You can describe your colours, style and product, then edit or regenerate until it fits. Review every image before you send it to customers.']],
   rel: ['solutions/content-engine', 'products/campaigns', 'products/webviews'],
 };
 P['solutions/team-collaboration'] = {
@@ -562,7 +562,7 @@ P['solutions/team-collaboration'] = {
     ['Activity overview', 'Review progress, completed work and pending tasks.'],
   ],
   steps: [['Plan', 'Create tasks with owners and dates.'], ['Collaborate', 'Discuss and update in context.'], ['Review', 'See progress and remove blockers.']],
-  faq: [['Is there team chat?', 'Yes. Channels, messages and mentions are built in.'], ['Can I track time?', 'Yes. Team members can record time against tasks.'], ['Can I limit access?', 'Yes. Permissions follow each person’s role.']],
+  faq: [['Is there team chat?', 'Yes. Channels, messages and mentions are built in.'], ['Can I track time?', 'Yes. Team members can record time against tasks.'], ['Can I limit access?', 'Yes. Permissions follow each person’s role.'], ['Can sales and support work on the same customer?', 'Yes. Both teams see the same customer history, can leave internal notes and mention each other without the customer seeing it.'], ['Can managers see team activity?', 'Yes. Activity insights show tasks completed, chats handled and time recorded, so you can balance work across the team.'], ['Does it replace our separate team chat app?', 'For many teams, yes. Channels, direct messages, tasks and meetings live in the same workspace as your customer conversations.']],
   rel: ['products/chatberry-meet', 'products/second-brain', 'solutions/department-management'],
 };
 P['solutions/ticket-management'] = {
@@ -597,7 +597,7 @@ P['solutions/workflow-development'] = {
     ['AI inside workflows', 'Let AI interpret data, generate replies and choose paths.'],
   ],
   steps: [['Design', 'Lay out triggers, logic and actions.'], ['Connect', 'Wire up APIs, webhooks and data.'], ['Run', 'Execute, monitor and refine.']],
-  faq: [['Can workflows be triggered externally?', 'Yes. Use webhooks or API calls.'], ['Can I add AI steps?', 'Yes. AI can classify, extract, write and decide.'], ['Can I monitor runs?', 'Yes. Track every run and inspect failures.']],
+  faq: [['Can workflows be triggered externally?', 'Yes. Use webhooks or API calls.'], ['Can I add AI steps?', 'Yes. AI can classify, extract, write and decide.'], ['Can I monitor runs?', 'Yes. Track every run and inspect failures.'], ['Can I write custom code?', 'Yes. Add code steps where the visual blocks are not enough, for example to transform data or call an internal service.'], ['How do I test a workflow before going live?', 'Run it with test data, inspect the input and output of each step, then switch it on when it behaves as expected.'], ['Can workflows send WhatsApp messages?', 'Yes. Any workflow can send approved templates or replies, update customer records and assign chats to your team.']],
   rel: ['products/workflow-orchestration', 'products/integrations', 'solutions/custom-solutions'],
 };
 
@@ -695,5 +695,7 @@ P['partners'] = {
   rel: ['solutions/custom-solutions', 'solutions/workflow-development', 'products/integrations'],
   cta: ['Become a partner', 'https://wa.me/918147715267?text=Hi%20Chatberry%2C%20I%27d%20like%20to%20become%20a%20partner.'],
 };
+
+Object.assign(P, require('./local.cjs'));
 
 module.exports = P;

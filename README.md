@@ -43,6 +43,8 @@ Then open http://localhost:4321.
 | `assets/site.css`, `assets/site.js` | Shared design and interactions for every page |
 | `scripts/site/content.cjs` | Text for every product, solution, industry and partner page |
 | `scripts/site/seo.cjs` | Google titles, descriptions and heading keywords for those pages |
+| `scripts/site/local.cjs` | The Bengaluru pages (city page and four industry pages). The office address is `OFFICE` in `build.cjs` and `LOCAL` in `set-site-url.cjs`: keep both the same as the Google Business Profile |
+| `scripts/site/posts.cjs` | Blog posts (`/blog/<slug>/`) and comparison pages (`/compare/<slug>/`). Add a post by copying one `posts.push({...})` block |
 | `scripts/site/build.cjs` | Builds the pages below from the content files |
 | `products/`, `solutions/`, `industries/`, `partners/`, `blog/`, `coming-soon/` | Generated pages; don't edit these by hand |
 | `privacy-policy/`, `terms-of-service/` | Legal pages. Edit the text inside `<article>` directly; the build keeps it |

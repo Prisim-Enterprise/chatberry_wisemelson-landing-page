@@ -34,7 +34,7 @@ const pages = [];
 
 const text = s => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&rsquo;|&#39;/g, '’').replace(/&quot;/g, '"').replace(/&[a-z]+;/g, ' ').replace(/\s+/g, ' ').trim();
 const ld = o => `<script type="application/ld+json">${JSON.stringify(o).replace(/</g, '\\u003c')}</script>`;
-const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: 'Prisim', url: 'https://www.prisim.co.in/', logo: SITE + '/assets/icon-512.png', contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: '+91-81477-15267', url: WA, availableLanguage: ['en', 'hi'] } };
+const ORG = { '@type': 'Organization', '@id': SITE + '/#org', name: 'Prisim', url: 'https://www.prisim.co.in/', logo: SITE + '/assets/icon-512.png', email: 'info@prisim.co.in', sameAs: ['https://www.linkedin.com/company/prisimai/', 'https://www.instagram.com/p_r_i_s_i_m/'], contactPoint: { '@type': 'ContactPoint', contactType: 'sales', telephone: '+91-81477-15267', url: WA, availableLanguage: ['en', 'hi'] } };
 
 // The office, as listed on Google Business Profile. Added to the home page and the Bengaluru pages.
 const LOCAL = { '@type': 'LocalBusiness', '@id': SITE + '/#office', name: 'Prisim', url: 'https://www.prisim.co.in/', image: SITE + '/assets/icon-512.png', telephone: '+91-97425-02964',
@@ -101,6 +101,7 @@ for (const rel of pages) {
     '<meta property="og:image:width" content="1200">',
     '<meta property="og:image:height" content="630">',
     `<meta name="twitter:image" content="${img}">`,
+    '<link rel="llms" href="/llms.txt">',
     ...data.map(ld),
     '<!-- /site-url -->',
   ].join('\n');

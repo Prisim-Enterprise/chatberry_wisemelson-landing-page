@@ -2,7 +2,7 @@
 //   Blog posts:       /blog/<slug>/    (newest first in the list below is not required; build.cjs sorts by date)
 //   Comparison pages: /compare/<slug>/
 // seoTitle: shown in Google, " | Chatberry" is added (keep it to 48 characters or fewer).
-// desc: 140–160 characters.
+// desc: 120–130 characters.
 module.exports = ({ APP, DEMO, WA }) => {
   const posts = [];
   const compare = [];
@@ -13,7 +13,7 @@ module.exports = ({ APP, DEMO, WA }) => {
     slug: 'whatsapp-business-api-pricing-india', date: '2026-12-05', dateH: '5 Dec 2026', read: '7 min read',
     title: 'WhatsApp Business API pricing in India, explained',
     seoTitle: 'WhatsApp Business API Pricing in India (2026)',
-    desc: 'How WhatsApp Business API pricing works in India: per-message charges, marketing vs utility rates, free service replies, GST, and a worked monthly example.',
+    desc: 'How WhatsApp Business API pricing works in India: message charges, free replies, GST and a worked monthly example. Free guide.',
     body: `
 <p class="lead">The WhatsApp Business API is not free, but it is also much cheaper than most people expect. You pay Meta for certain messages, plus a platform for the software you use to send them. Here is how each part works for Indian businesses.</p>
 <h2 id="two-parts">Two parts to your bill</h2>
@@ -84,7 +84,7 @@ module.exports = ({ APP, DEMO, WA }) => {
     slug: 'whatsapp-for-real-estate', date: '2026-12-05', dateH: '5 Dec 2026', read: '6 min read',
     title: 'How real estate teams use WhatsApp to get more site visits',
     seoTitle: 'WhatsApp for Real Estate: A Practical Guide',
-    desc: 'A practical WhatsApp playbook for builders and brokers: instant replies to property enquiries, buyer qualification, site-visit booking and follow-ups.',
+    desc: 'A WhatsApp playbook for builders and brokers: instant replies, buyer qualification, site-visit booking and follow-ups. Free guide.',
     body: `
 <p class="lead">Property buyers enquire with several projects at once, usually in the evening. The developer who replies first, with the right brochure and a clear next step, gets the site visit. WhatsApp is where that race is won.</p>
 <h2 id="why">Why WhatsApp works for property sales</h2>
@@ -129,7 +129,7 @@ module.exports = ({ APP, DEMO, WA }) => {
     slug: 'whatsapp-for-schools', date: '2026-12-05', dateH: '5 Dec 2026', read: '6 min read',
     title: 'WhatsApp for schools: admissions, fees and parent updates',
     seoTitle: 'WhatsApp for Schools: Admissions and Parents',
-    desc: 'How schools, colleges and coaching centres use WhatsApp for admission enquiries, fee reminders and parent updates, without overloading the front office.',
+    desc: 'How schools, colleges and coaching centres use WhatsApp for admission enquiries, fee reminders and parent updates. Free guide.',
     body: `
 <p class="lead">Parents expect quick answers on WhatsApp, especially during admission season. Schools that set it up properly answer more enquiries, collect fees faster and spend less time on phone calls.</p>
 <h2 id="problem">The problem with personal numbers and groups</h2>
@@ -170,7 +170,7 @@ module.exports = ({ APP, DEMO, WA }) => {
     slug: 'whatsapp-for-hotels-and-restaurants', date: '2026-12-05', dateH: '5 Dec 2026', read: '6 min read',
     title: 'WhatsApp for hotels and restaurants: bookings, guests and reviews',
     seoTitle: 'WhatsApp for Hotels and Restaurants: A Guide',
-    desc: 'How hotels and restaurants use WhatsApp to take bookings, send guest information automatically, collect Google reviews and bring past guests back.',
+    desc: 'How hotels and restaurants use WhatsApp to take bookings, inform guests, collect Google reviews and bring guests back. Free guide.',
     body: `
 <p class="lead">Guests already message hotels and restaurants on WhatsApp to ask about tables, rooms and timings. Set it up properly and that same chat takes the booking, sends the details and brings the guest back next month.</p>
 <h2 id="bookings">Take bookings in the chat</h2>
@@ -207,7 +207,7 @@ module.exports = ({ APP, DEMO, WA }) => {
     slug: 'whatsapp-ordering-for-distributors', date: '2026-12-05', dateH: '5 Dec 2026', read: '6 min read',
     title: 'WhatsApp ordering for distributors and manufacturers',
     seoTitle: 'WhatsApp Ordering for Distributors: A Guide',
-    desc: 'How manufacturers and distributors take dealer orders, share price lists, send payment reminders and coordinate field teams on WhatsApp.',
+    desc: 'How manufacturers and distributors take dealer orders, share price lists and send payment reminders on WhatsApp. Free guide.',
     body: `
 <p class="lead">Dealers and retailers already order on WhatsApp, as messages, photos and voice notes to whichever salesperson they know. Put that in one system and you stop losing orders, chasing payments by phone and arguing over old price lists.</p>
 <h2 id="problem">Where orders get lost today</h2>
@@ -295,19 +295,19 @@ module.exports = ({ APP, DEMO, WA }) => {
   });
   compare.push(vs({
     key: 'wati', name: 'Wati', short: 'Compare WhatsApp Tools',
-    desc: 'Chatberry vs Wati compared: what both WhatsApp Business API platforms offer, where Chatberry differs with CRM, AI agents and local support, and how to choose.',
+    desc: 'Chatberry vs Wati: what both WhatsApp platforms offer, where Chatberry differs, and how to choose the right one. Updated 2026.',
     intro: 'Wati is a well-known WhatsApp Business API platform with a shared team inbox, broadcasts, a chatbot builder and integrations, popular with small and mid-sized businesses. If you are comparing it with Chatberry, this page sets out what is the same, what is different and the questions worth asking.',
     them: 'If you only need a shared WhatsApp inbox and broadcasts, prefer a widely used self-serve tool with a large online help library, and do not need CRM, ticketing or custom workflows in the same place, Wati may be enough for you.',
   }));
   compare.push(vs({
     key: 'aisensy', name: 'AiSensy', short: 'Compare WhatsApp Tools',
-    desc: 'Chatberry vs AiSensy compared: broadcasts and campaigns on both, plus where Chatberry adds CRM, AI agents, ticketing and local Bengaluru support.',
+    desc: 'Chatberry vs AiSensy: broadcasts on both, plus where Chatberry adds CRM, AI agents, ticketing and local support. Updated 2026.',
     intro: 'AiSensy is an Indian WhatsApp Business API platform known for broadcast campaigns, drip marketing and ready-made chatbot templates. If marketing broadcasts are your main need, both will do the job. The differences show up when you need more than campaigns.',
     them: 'If your main use is sending broadcast campaigns, you want ready-made chatbot templates to start quickly, and you do not need CRM, ticketing or custom records in the same workspace, AiSensy may suit you.',
   }));
   compare.push(vs({
     key: 'interakt', name: 'Interakt', short: 'Which One to Choose',
-    desc: 'Chatberry vs Interakt compared: shared inbox and WhatsApp commerce on both, and where Chatberry adds a full CRM, AI agents, ticketing and local support.',
+    desc: 'Chatberry vs Interakt: a shared inbox on both, and where Chatberry adds CRM, AI agents, ticketing and local support. Updated 2026.',
     intro: 'Interakt is a WhatsApp Business API platform from the Haptik group, often chosen by small businesses for its shared inbox, simple automation and WhatsApp catalogue features for online stores. Here is how it compares with Chatberry and how to decide.',
     them: 'If you run a small online store, mainly need a simple shared inbox, catalogue and order notifications, and want a straightforward self-serve setup, Interakt may be a good fit.',
   }));

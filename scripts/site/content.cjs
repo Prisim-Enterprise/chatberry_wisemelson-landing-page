@@ -240,8 +240,8 @@ P['products/ticketing'] = {
   ],
   steps: [['Receive', 'Tickets come from chats, forms or your team.'], ['Assign', 'Rules send each one to the right owner.'], ['Resolve', 'Track progress and update the customer until it is closed.']],
   uses: ['Complaints', 'Service requests', 'Returns', 'Escalations', 'SLA tracking'],
-  faq: [['Can a WhatsApp chat become a ticket?', 'Yes. Convert any conversation into a ticket with its history attached.'], ['Can customers see the status?', 'Yes. Send status updates automatically as the ticket moves.'], ['Can I set deadlines?', 'Yes. Set due times and get alerts before tickets go overdue.']],
-  rel: ['solutions/ticket-management', 'solutions/customer-support', 'products/team-management'],
+  faq: [['Can a WhatsApp chat become a ticket?', 'Yes. Convert any conversation into a ticket with its history attached.'], ['Can customers see the status?', 'Yes. Send status updates automatically as the ticket moves.'], ['Can I set deadlines?', 'Yes. Set due times and get alerts before tickets go overdue.'], ['Does the customer have to repeat the problem?', 'No. The ticket is created from the chat, so whoever picks it up can read the conversation first.']],
+  rel: ['solutions/ticket-management', 'solutions/customer-support', 'products/voice-calling'],
 };
 P['products/chatberry-meet'] = {
   name: 'Chatberry Meet', title: 'Chatberry Meet – Team chat, meetings and webinars',
@@ -258,7 +258,7 @@ P['products/chatberry-meet'] = {
   ],
   steps: [['Chat', 'Discuss work in channels and messages.'], ['Meet', 'Start a call or meeting in one tap.'], ['Host', 'Run webinars and classes for bigger audiences.']],
   uses: ['Team channels', 'Video meetings', 'Webinars', 'Online classes', 'Training'],
-  faq: [['Can customers join meetings?', 'Yes. Invite customers and guests to meetings and webinars.'], ['Is chat history saved?', 'Yes. Conversations stay organised in channels and threads.'], ['Can I run online classes?', 'Yes. Meet supports live classes and training sessions.']],
+  faq: [['Can customers join meetings?', 'Yes. Invite customers and guests to meetings and webinars.'], ['Is chat history saved?', 'Yes. Conversations stay organised in channels and threads.'], ['Can I run online classes?', 'Yes. Meet supports live classes and training sessions.'], ['Do I need a separate app for team chat?', 'No. Messages, calls, meetings and webinars are in one workspace, next to the customer conversations your team already handles.']],
   rel: ['solutions/team-collaboration', 'products/team-management', 'industries/education'],
 };
 P['products/knowledge-base'] = {
@@ -294,7 +294,7 @@ P['products/analytics-bi'] = {
   ],
   steps: [['Collect', 'Data flows in from campaigns, chats and operations.'], ['Understand', 'Dashboards and AI explain what changed.'], ['Act', 'Turn insights into campaigns, tasks and workflows.']],
   uses: ['Campaign reports', 'Response times', 'Conversion tracking', 'Retention', 'Team dashboards'],
-  faq: [['Do I need to build reports?', 'Ready-made dashboards cover common needs, and you can explore further with AI.'], ['Can I see team performance?', 'Yes. Response times, workload and activity are all tracked.'], ['Can I export data?', 'Yes. Export reports or connect data to other tools.']],
+  faq: [['Do I need to build reports?', 'Ready-made dashboards cover common needs, and you can explore further with AI.'], ['Can I see team performance?', 'Yes. Response times, workload and activity are all tracked.'], ['Can I export data?', 'Yes. Export reports or connect data to other tools.'], ['What should I look at first?', 'Start with first reply time and leads per campaign. They show quickly whether enquiries are being answered and which messages bring people in.']],
   rel: ['solutions/analytics', 'products/business-score', 'products/campaigns'],
 };
 P['products/business-score'] = {
@@ -404,7 +404,7 @@ P['solutions/custom-solutions'] = {
   ],
   steps: [['Plan', 'Map what the platform covers and what you’ll build.'], ['Build', 'Configure modules and add your custom parts.'], ['Deliver', 'Launch for clients and keep improving.']],
   uses: ['Industry solutions', 'Client projects', 'Internal tools', 'Partner offerings'],
-  faq: [['Who is this for?', 'Agencies, consultants, developers and businesses with specific needs.'], ['Can I add my own code?', 'Yes. Connect custom services through APIs and webhooks.'], ['Can I sell what I build?', 'Yes. Talk to us about partnering to deliver solutions to clients.']],
+  faq: [['Who is this for?', 'Agencies, consultants, developers and businesses with specific needs.'], ['Can I add my own code?', 'Yes. Connect custom services through APIs and webhooks.'], ['Can I sell what I build?', 'Yes. Talk to us about partnering to deliver solutions to clients.'], ['Where do I start?', 'Tell us what you want to build. We look at which parts Chatberry already covers and which parts need custom work.']],
   rel: ['solutions/workflow-development', 'products/customer-os', 'partners'],
 };
 P['solutions/customer-journeys'] = {
@@ -439,7 +439,7 @@ P['solutions/customer-support'] = {
     ['Know the customer', 'Past orders and conversations sit next to every chat.'],
   ],
   steps: [['Answer', 'AI handles common questions instantly.'], ['Escalate', 'The right agent takes over when needed.'], ['Resolve', 'Track the issue to the end and learn from it.']],
-  faq: [['Will customers know they are talking to AI?', 'You decide how the AI introduces itself and when it passes chats to people.'], ['Can AI raise tickets?', 'Yes. Conversations can become tickets automatically.'], ['Can I measure support quality?', 'Yes. Track response times, resolutions and workload.']],
+  faq: [['Will customers know they are talking to AI?', 'You decide how the AI introduces itself and when it passes chats to people.'], ['Can AI raise tickets?', 'Yes. Conversations can become tickets automatically.'], ['Can I measure support quality?', 'Yes. Track response times, resolutions and workload.'], ['Which channels can support use?', 'WhatsApp, Instagram and website chat all arrive in one support inbox, so agents do not have to switch between apps to reply.']],
   rel: ['products/ai-agents', 'solutions/ticket-management', 'products/omnichannel'],
 };
 P['solutions/department-management'] = {
@@ -492,7 +492,7 @@ P['solutions/lead-engagement'] = {
     ['AI handles the routine', 'Suggested and automatic replies for common questions.'],
   ],
   steps: [['Connect', 'Add every lead channel.'], ['Respond', 'AI and your team reply quickly.'], ['Track', 'See which chats move forward and which stall.']],
-  faq: [['Can AI reply to leads?', 'Yes, for common questions, with your team taking over when needed.'], ['Can I see slow responses?', 'Yes. Response times are tracked per team and person.'], ['Does it work with Instagram?', 'Yes, alongside WhatsApp and website chat.']],
+  faq: [['Can AI reply to leads?', 'Yes, for common questions, with your team taking over when needed.'], ['Can I see slow responses?', 'Yes. Response times are tracked per team and person.'], ['Does it work with Instagram?', 'Yes, alongside WhatsApp and website chat.'], ['Can two people reply to the same lead?', 'Chats are assigned to one owner, and others can be brought in with the full history, so the lead gets one clear answer.']],
   rel: ['products/omnichannel', 'solutions/lead-capture', 'solutions/ai-lead-qualification'],
 };
 P['solutions/lead-management'] = {
@@ -580,7 +580,7 @@ P['solutions/ticket-management'] = {
     ['Performance tracking', 'Resolution times, backlog and team workload.'],
   ],
   steps: [['Capture', 'Requests become tickets automatically.'], ['Route', 'The right team gets each ticket.'], ['Resolve', 'Track to closure and keep customers updated.']],
-  faq: [['Can customers submit tickets themselves?', 'Yes, through a simple branded form.'], ['Can tickets escalate automatically?', 'Yes. Set rules for overdue or high-priority tickets.'], ['Can I report on support?', 'Yes. Track volumes, resolution times and workload.']],
+  faq: [['Can customers submit tickets themselves?', 'Yes, through a simple branded form.'], ['Can tickets escalate automatically?', 'Yes. Set rules for overdue or high-priority tickets.'], ['Can I report on support?', 'Yes. Track volumes, resolution times and workload.'], ['Can a WhatsApp chat become a ticket?', 'Yes. Turn a chat into a ticket in one click, and it goes to the right team with the conversation attached.']],
   rel: ['products/ticketing', 'solutions/customer-support', 'products/workflow-orchestration'],
 };
 P['solutions/workflow-development'] = {
@@ -617,7 +617,7 @@ P['industries/education'] = {
   ],
   steps: [['Enquire', 'Students ask on WhatsApp, web or Instagram.'], ['Engage', 'AI answers and books demos or visits.'], ['Enrol', 'Admissions team follows up and closes.']],
   uses: ['Schools', 'Colleges', 'Coaching centres', 'Online courses', 'Training institutes'],
-  faq: [['Can AI answer course questions?', 'Yes, using the course, fee and schedule information you approve.'], ['Can we message parents?', 'Yes. Send updates and reminders on WhatsApp.'], ['Does it help with admissions?', 'Yes. Track every applicant from enquiry to enrolment.']],
+  faq: [['Can AI answer course questions?', 'Yes, using the course, fee and schedule information you approve.'], ['Can we message parents?', 'Yes. Send updates and reminders on WhatsApp.'], ['Does it help with admissions?', 'Yes. Track every applicant from enquiry to enrolment.'], ['Is it only for schools?', 'No. Colleges and coaching centres use the same tools for course enquiries, admissions, fee reminders and updates to students and parents.']],
   rel: ['solutions/lead-management', 'products/ai-agents', 'products/campaigns'],
 };
 P['industries/hospitality'] = {
@@ -635,7 +635,7 @@ P['industries/hospitality'] = {
   ],
   steps: [['Enquire', 'Guests ask about rooms, tables or packages.'], ['Book', 'AI and staff guide them to a confirmed booking.'], ['Return', 'Follow-ups and offers bring them back.']],
   uses: ['Hotels', 'Resorts', 'Restaurants', 'Travel agencies', 'Event venues'],
-  faq: [['Can guests book on WhatsApp?', 'Yes. Share booking pages and confirm in the chat.'], ['Can AI reply at night?', 'Yes. AI answers common questions any time.'], ['Can we send offers to past guests?', 'Yes, to guests who have opted in.']],
+  faq: [['Can guests book on WhatsApp?', 'Yes. Share booking pages and confirm in the chat.'], ['Can AI reply at night?', 'Yes. AI answers common questions any time.'], ['Can we send offers to past guests?', 'Yes, to guests who have opted in.'], ['Does it help with travel agents and corporate bookings?', 'Yes. You can keep agents, tour operators and corporate partners in the same workspace as your guest conversations.']],
   rel: ['products/ai-agents', 'products/webviews', 'products/campaigns'],
 };
 P['industries/manufacturing-distribution'] = {
@@ -653,7 +653,7 @@ P['industries/manufacturing-distribution'] = {
   ],
   steps: [['Receive', 'Orders and enquiries arrive from every channel.'], ['Process', 'Forms and workflows capture and route details.'], ['Deliver', 'Teams coordinate production and dispatch.']],
   uses: ['Dealer orders', 'Catalogues', 'Payment reminders', 'Work orders', 'Dispatch updates'],
-  faq: [['Can dealers order on WhatsApp?', 'Yes. Share order forms and catalogues in the chat.'], ['Can the factory team use it?', 'Yes. Work orders and updates can be managed in Chatberry.'], ['Can we send payment reminders?', 'Yes. Automate reminders based on due dates.']],
+  faq: [['Can dealers order on WhatsApp?', 'Yes. Share order forms and catalogues in the chat.'], ['Can the factory team use it?', 'Yes. Work orders and updates can be managed in Chatberry.'], ['Can we send payment reminders?', 'Yes. Automate reminders based on due dates.'], ['What happens after a dealer sends an order?', 'A workflow passes the details to the right team automatically, so sales and the factory work from the same information.']],
   rel: ['products/workflow-orchestration', 'products/webviews', 'solutions/department-management'],
 };
 P['industries/real-estate'] = {
@@ -671,7 +671,7 @@ P['industries/real-estate'] = {
   ],
   steps: [['Capture', 'Enquiries from ads, portals and WhatsApp.'], ['Qualify', 'AI gathers needs and books visits.'], ['Close', 'Sales follows up until the deal is done.']],
   uses: ['Builders', 'Brokers', 'Channel partners', 'Site visits', 'Project launches'],
-  faq: [['Can AI qualify buyers?', 'Yes. It asks about budget, location and timeline.'], ['Can we share brochures?', 'Yes, as files or interactive project pages.'], ['Can we track site visits?', 'Yes. Book, remind and record outcomes.']],
+  faq: [['Can AI qualify buyers?', 'Yes. It asks about budget, location and timeline.'], ['Can we share brochures?', 'Yes, as files or interactive project pages.'], ['Can we track site visits?', 'Yes. Book, remind and record outcomes.'], ['Can several salespeople share the enquiries?', 'Yes. Enquiries arrive in one sales inbox and are assigned to the right person, with the buyer’s budget, location and past messages attached.']],
   rel: ['solutions/ai-lead-qualification', 'solutions/lead-management', 'products/webviews'],
 };
 
@@ -691,7 +691,7 @@ P['partners'] = {
   ],
   steps: [['Talk to us', 'Tell us about your business and clients.'], ['Get set up', 'Training, materials and a demo workspace.'], ['Build together', 'Deliver your first projects with our help.'], ['Grow', 'Expand to more clients and solutions.']],
   uses: ['Agencies', 'Consultants', 'Resellers', 'Developers', 'System integrators'],
-  faq: [['Who can become a partner?', 'Agencies, consultants, resellers, technology providers and developers who want to deliver or build with Chatberry.'], ['Do you provide training?', 'Yes. We help your team learn the platform and sell it.'], ['How do I apply?', 'Message us on WhatsApp and we’ll set up a call.']],
+  faq: [['Who can become a partner?', 'Agencies, consultants, resellers, technology providers and developers who want to deliver or build with Chatberry.'], ['Do you provide training?', 'Yes. We help your team learn the platform and sell it.'], ['How do I apply?', 'Message us on WhatsApp and we’ll set up a call.'], ['Do I need developers to become a partner?', 'No. Agencies and consultants can deliver projects with the ready-made modules. Developers can go further with integrations and custom solutions.']],
   rel: ['solutions/custom-solutions', 'solutions/workflow-development', 'products/integrations'],
   cta: ['Become a partner', 'https://wa.me/918147715267?text=Hi%20Chatberry%2C%20I%27d%20like%20to%20become%20a%20partner.'],
 };

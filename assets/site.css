@@ -648,3 +648,10 @@ section { position: relative; }
 @media (max-width: 980px) { .bgrid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .bgrid { grid-template-columns: 1fr; } }
 .local__card address small { display: block; margin-top: 6px; color: rgba(255,255,255,.7); font-size: 13px; }
+
+/* About page, list-page text and footer social links */
+.about { padding-top: 60px; }
+.about .prose, .blist__intro { max-width: 760px; }
+.blist__intro { margin-top: 70px; }
+.foot__about .foot__soc { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; font-size: 14px; }
+.foot__soc a:hover { color: var(--ink); }

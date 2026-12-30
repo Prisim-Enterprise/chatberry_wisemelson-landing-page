@@ -52,7 +52,7 @@ function head(title, desc, extra = '') {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=9">
+<link rel="stylesheet" href="/assets/site.css?v=10">
 ${extra}</head>
 <body>
 <a class="sr" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@ ${header()}
 `;
 }
 function brand() {
-  return `<a class="brand" href="/">${ICON()}<span><b>Chatberry</b><small>Product by <img src="/assets/prisim-logo-white.png" alt="Prisim" width="149" height="53"></small></span></a>`;
+  return `<a class="brand" href="/">${ICON()}<span><b>Chatberry</b><small>Product by <img src="/assets/prisim-logo-white.webp" alt="Prisim" width="149" height="53"></small></span></a>`;
 }
 function header() {
   const li = g => list(g).map(k => `<li><a href="${url(k)}">${esc(P[k].name)}</a></li>`).join('');
@@ -96,10 +96,12 @@ function footer() {
   return `<footer class="foot">
   <div class="foot__grid">
     <div class="foot__about">${brand()}<p>Every customer conversation, handled. Offered and supported by Prisim.</p>
-      <address class="foot__addr">Prisim, ${esc(OFFICE.street)}, ${OFFICE.city}, ${OFFICE.region} ${OFFICE.pin} · <a href="tel:${OFFICE.tel}">${OFFICE.phone}</a></address></div>
+      <address class="foot__addr">Prisim, ${esc(OFFICE.street)}, ${OFFICE.city}, ${OFFICE.region} ${OFFICE.pin} · <a href="tel:${OFFICE.tel}">${OFFICE.phone}</a></address>
+      <p class="foot__soc"><a href="https://www.linkedin.com/company/prisimai/" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/p_r_i_s_i_m/" rel="noopener">Instagram</a><a href="mailto:info@prisim.co.in">info@prisim.co.in</a></p></div>
     <div><p class="foot__h">Product</p><ul>${li('products', 6)}</ul></div>
     <div><p class="foot__h">Solutions</p><ul>${li('solutions', 6)}</ul></div>
     <div><p class="foot__h">Company</p><ul>
+      <li><a href="/about/">About Prisim</a></li>
       <li><a href="${url('partners')}">Partners</a></li>
       <li><a href="/blog/">Blog</a></li>
       <li><a href="/compare/">Compare</a></li>
@@ -245,7 +247,7 @@ const POST = {
   slug: 'getting-started-with-whatsapp-automation', date: '2026-10-19', dateH: '19 Oct 2026', read: '5 min read',
   title: 'WhatsApp automation for beginners: what to automate first',
   seoTitle: 'WhatsApp Automation: A Beginner’s Guide',
-  desc: 'A practical starting plan for WhatsApp automation: which conversations to automate first, how templates and sessions work, and how to tell if it is working.',
+  desc: 'A practical plan for WhatsApp automation: what to automate first, how templates work and how to tell if it is working. Free guide.',
   body: `
 <p class="lead">Most businesses don’t need a huge automation project. They need the five or six conversations they have every day to happen faster and more reliably. This guide shows where to start.</p>
 <h2 id="start-small">Start with the questions you answer every day</h2>
@@ -305,7 +307,7 @@ function blogIndex(topic) {
   const card = `<a class="bcard rv" href="/blog/${top.slug}/"><div class="bcard__img" aria-hidden="true"><span>WhatsApp</span>${ICON('#fff', '#4169E1')}</div><div class="bcard__body"><span class="lbl">WhatsApp automation <em>Latest</em></span><h2>${esc(top.title)}</h2><p>${esc(top.desc)}</p><small>Chatberry Team · ${top.dateH} · ${top.read}</small><span class="arw">Read article ${ARROW}</span></div></a>
     <div class="bgrid">${rest.map((p, i) => `<a class="bmini rv d${i % 3}" href="/blog/${p.slug}/"><small>${p.dateH} · ${p.read}</small><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p><span class="arw">Read ${ARROW}</span></a>`).join('')}</div>`;
   const t = topic ? 'WhatsApp automation articles' : 'Blog';
-  return head(topic ? 'WhatsApp Automation Articles' : 'WhatsApp Automation Blog', topic ? 'Every Chatberry article on WhatsApp automation: templates, chatbots, campaigns and the WhatsApp Business API, explained for growing Indian businesses.' : 'Practical guides on WhatsApp marketing, AI chatbots and automation for growing businesses in India, written by the Chatberry team at Prisim.', `<link rel="alternate" type="application/rss+xml" title="Chatberry Blog" href="/blog/feed.xml">\n`) + `<main id="main">
+  return head(topic ? 'WhatsApp Automation Articles' : 'WhatsApp Automation Blog', topic ? 'Every Chatberry article on WhatsApp automation: templates, chatbots, campaigns and the WhatsApp Business API. Free to read.' : 'Practical guides on WhatsApp marketing, AI chatbots and automation for growing businesses in India, from Prisim. Free to read.', `<link rel="alternate" type="application/rss+xml" title="Chatberry Blog" href="/blog/feed.xml">\n`) + `<main id="main">
   <section class="phero phero--short">
     <div class="hero__glow" aria-hidden="true"></div>
     <div class="phero__copy">
@@ -316,6 +318,11 @@ function blogIndex(topic) {
   <section class="blist wrap" aria-label="${esc(t)}">
     <div class="chipsnav rv"><a href="/blog/"${topic ? '' : ' aria-current="page"'}>All <span>${POSTS.length}</span></a><a href="/blog/topic/whatsapp-api/"${topic ? ' aria-current="page"' : ''}>WhatsApp automation <span>${POSTS.length}</span></a><a href="/compare/">Comparisons <span>${COMPARE.length}</span></a></div>
     ${card}
+    <div class="prose blist__intro rv">
+      <h2>Where to start</h2>
+      <p>New to WhatsApp for business? Begin with <a href="/blog/getting-started-with-whatsapp-automation/">what to automate first</a>. It helps you pick one chat to improve this week. Then read <a href="/blog/whatsapp-business-api-pricing-india/">how pricing works in India</a>, so you know what each message costs before you plan a campaign.</p>
+      <p>The other guides are written for one type of business each: property, schools, hotels and distributors. Each one covers the chats that matter most in that business and the steps to set them up. If you are choosing a tool, see <a href="/compare/">our comparisons</a>.</p>
+    </div>
   </section>
 </main>
 ` + footer();
@@ -389,7 +396,7 @@ function comparePage(c) {
 ` + footer();
 }
 function compareIndex() {
-  return head('Compare WhatsApp Business Tools', 'Compare Chatberry with Wati, AiSensy and Interakt: what each WhatsApp Business API platform offers, the questions to ask, and how to choose the right one.') + `<main id="main">
+  return head('Compare WhatsApp Business Tools', 'Compare Chatberry with Wati, AiSensy and Interakt: what each WhatsApp platform offers and how to choose the right one for you.') + `<main id="main">
   <section class="phero phero--short">
     <div class="hero__glow" aria-hidden="true"></div>
     <div class="phero__copy">
@@ -400,7 +407,55 @@ function compareIndex() {
   <section class="blist wrap" aria-label="Comparisons">
     <div class="bgrid">${COMPARE.map((c, i) => `<a class="bmini rv d${i % 3}" href="/compare/${c.slug}/"><small>Comparison</small><h2>${esc(c.title)}</h2><p>${esc(c.desc)}</p><span class="arw">Read ${ARROW}</span></a>`).join('')}</div>
     <p class="blist__more rv">Not sure what to look for? Read <a href="/blog/whatsapp-business-api-pricing-india/">how WhatsApp Business API pricing works in India</a>.</p>
+    <div class="prose blist__intro rv">
+      <h2>How to choose a WhatsApp platform</h2>
+      <p>Most platforms use the same official WhatsApp Business API, so the basics are alike. You get a business number, a shared inbox, campaigns and simple chatbots. The real differences are in what sits around them.</p>
+      <ul>
+        <li><b>Your main need.</b> If you only send campaigns, a simple tool may be enough. If you also need a CRM, tickets or custom steps, check that they are included.</li>
+        <li><b>The full cost.</b> Ask about the plan price, Meta’s message charges and any extra fee added to each message.</li>
+        <li><b>AI.</b> Ask what the AI can learn from, and how it hands a chat to a person.</li>
+        <li><b>Setup and help.</b> Find out who sets up your number, trains your team and answers when something breaks.</li>
+        <li><b>Leaving later.</b> Make sure you can export your contacts and keep your number.</li>
+      </ul>
+      <p>Try each tool with one real task from your own business before you decide. Answer a common question, book a visit or send one campaign, and ask the people who will use it every day what they think. You can <a href="${DEMO}">book a Chatberry demo</a> and bring your questions.</p>
+    </div>
   </section>
+</main>
+` + footer();
+}
+
+/* ---------------- about ---------------- */
+// Facts here come from prisim.co.in. Keep the two in step.
+function aboutPage() {
+  return head('About Prisim, the Team Behind Chatberry', 'Chatberry is a product by Prisim, a software and digital marketing company in Bengaluru. See what we do and how to reach us.') + `<main id="main">
+  <section class="phero phero--short">
+    <div class="hero__glow" aria-hidden="true"></div>
+    <div class="phero__copy">
+      <h1 class="h-xl h-xl--p"><span class="lbl rv h1kw">About <em>Prisim, Bengaluru</em></span><span class="ln"><span>The team behind</span></span><span class="ln"><span>Chatberry.</span></span></h1>
+      <p class="rv d2">Prisim builds the software that runs a business and the marketing that brings it customers. Chatberry is our product for customer conversations.</p>
+    </div>
+  </section>
+  <section class="wrap about">
+    <div class="prose rv">
+      <h2>Why Chatberry</h2>
+      <p>Many businesses already talk to customers on WhatsApp, often from one phone. Chats get missed, and nobody can see who replied. Chatberry brings WhatsApp, Instagram and website chat into one inbox, with AI agents, campaigns, tickets and a CRM around it. <a href="/#features">See what Chatberry does</a>.</p>
+      <h2>What Prisim does</h2>
+      <p>Two teams work under one roof, so the software and the marketing are planned together.</p>
+      <ul>
+        <li><b>Software development.</b> Custom software, CRMs and dashboards, WhatsApp automation, AI call analytics, and accounting and billing tools.</li>
+        <li><b>Digital marketing.</b> SEO, social media, Meta and Google Ads, and website design.</li>
+      </ul>
+      <h2>How we work with you</h2>
+      <ul>
+        <li><b>Set up together.</b> We help you connect your number, build your first journeys and train your team.</li>
+        <li><b>Honest advice.</b> We tell you what is realistic, including when something is not worth paying for yet.</li>
+        <li><b>Local help.</b> Our office is in Mathikere, Bengaluru, and we work with businesses wherever they are.</li>
+      </ul>
+      <h2>Get in touch</h2>
+      <p>Email <a href="mailto:info@prisim.co.in">info@prisim.co.in</a>, <a href="${WA}">message us on WhatsApp</a>, or call the office. You are welcome to visit for a demo: bring a few real customer questions and we will show you how Chatberry would answer them. See <a href="https://www.prisim.co.in/about/" rel="noopener">prisim.co.in</a> to learn more about the company.</p>
+    </div>
+  </section>
+${localSec('about')}
 </main>
 ` + footer();
 }
@@ -462,5 +517,5 @@ W('blog/index.html', blogIndex(false)); W('blog/topic/whatsapp-api/index.html', 
 for (const p of POSTS) W(`blog/${p.slug}/index.html`, blogPost(p));
 W('compare/index.html', compareIndex()); for (const c of COMPARE) W(`compare/${c.slug}/index.html`, comparePage(c)); W('blog/feed.xml', feed());
 for (const f of ['privacy-policy/index.html', 'terms-of-service/index.html', 'refund-policy/index.html']) W(f, legal(f));
-W('coming-soon/index.html', simple('soon')); W('404.html', simple('404'));
-console.log(`built ${n} pages + blog (${POSTS.length + 2}) + compare (${COMPARE.length + 1}) + legal (3) + coming-soon + 404`);
+W('about/index.html', aboutPage()); W('coming-soon/index.html', simple('soon')); W('404.html', simple('404'));
+console.log(`built ${n} pages + blog (${POSTS.length + 2}) + compare (${COMPARE.length + 1}) + about + legal (3) + coming-soon + 404`);

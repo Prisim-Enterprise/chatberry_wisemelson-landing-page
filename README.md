@@ -47,6 +47,7 @@ Then open http://localhost:4321.
 | `scripts/site/posts.cjs` | Blog posts (`/blog/<slug>/`) and comparison pages (`/compare/<slug>/`). Add a post by copying one `posts.push({...})` block |
 | `scripts/site/build.cjs` | Builds the pages below from the content files |
 | `products/`, `solutions/`, `industries/`, `partners/`, `blog/`, `coming-soon/` | Generated pages; don't edit these by hand |
+| `about/` | About page. Text is in `aboutPage()` in `scripts/site/build.cjs` |
 | `privacy-policy/`, `terms-of-service/` | Legal pages. Edit the text inside `<article>` directly; the build keeps it |
 | `assets/` | Logo, icons and favicons |
 | `public/assets/img/` | Share images for link previews |

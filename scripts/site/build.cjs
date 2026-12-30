@@ -52,7 +52,7 @@ function head(title, desc, extra = '') {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=8">
+<link rel="stylesheet" href="/assets/site.css?v=9">
 ${extra}</head>
 <body>
 <a class="sr" href="#main">Skip to content</a>
@@ -62,7 +62,7 @@ ${header()}
 `;
 }
 function brand() {
-  return `<a class="brand" href="/" aria-label="Chatberry home">${ICON()}<span><b>Chatberry</b><small>Product by <img src="/assets/prisim-logo-white.png" alt="Prisim"></small></span></a>`;
+  return `<a class="brand" href="/">${ICON()}<span><b>Chatberry</b><small>Product by <img src="/assets/prisim-logo-white.png" alt="Prisim" width="149" height="53"></small></span></a>`;
 }
 function header() {
   const li = g => list(g).map(k => `<li><a href="${url(k)}">${esc(P[k].name)}</a></li>`).join('');
@@ -83,9 +83,9 @@ function header() {
     <li><a href="${DEMO}"><small>06</small>Book a demo</a></li>
   </ul>
   <div class="menu__side">
-    <div><h3>Products</h3><ul>${li('products')}</ul></div>
-    <div><h3>Solutions</h3><ul>${li('solutions')}</ul></div>
-    <div><h3>Industries</h3><ul class="one">${li('industries')}</ul></div>
+    <div><p class="menu__h">Products</p><ul>${li('products')}</ul></div>
+    <div><p class="menu__h">Solutions</p><ul>${li('solutions')}</ul></div>
+    <div><p class="menu__h">Industries</p><ul class="one">${li('industries')}</ul></div>
     <a class="pill pill--accent" href="${APP}" style="justify-self:start">Start for free</a>
   </div>
 </nav>
@@ -97,9 +97,9 @@ function footer() {
   <div class="foot__grid">
     <div class="foot__about">${brand()}<p>Every customer conversation, handled. Offered and supported by Prisim.</p>
       <address class="foot__addr">Prisim, ${esc(OFFICE.street)}, ${OFFICE.city}, ${OFFICE.region} ${OFFICE.pin} · <a href="tel:${OFFICE.tel}">${OFFICE.phone}</a></address></div>
-    <div><h4>Product</h4><ul>${li('products', 6)}</ul></div>
-    <div><h4>Solutions</h4><ul>${li('solutions', 6)}</ul></div>
-    <div><h4>Company</h4><ul>
+    <div><p class="foot__h">Product</p><ul>${li('products', 6)}</ul></div>
+    <div><p class="foot__h">Solutions</p><ul>${li('solutions', 6)}</ul></div>
+    <div><p class="foot__h">Company</p><ul>
       <li><a href="${url('partners')}">Partners</a></li>
       <li><a href="/blog/">Blog</a></li>
       <li><a href="/compare/">Compare</a></li>
@@ -114,7 +114,7 @@ function footer() {
   </div>
   <div class="foot__word" aria-hidden="true">Chatberry<span>.</span></div>
 </footer>
-<a class="wa" href="${WA}" aria-label="Chat with us on WhatsApp"><i><svg viewBox="0 0 24 24"><path d="M12 2.2A9.7 9.7 0 0 0 3.7 16.9L2.3 21.8l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1c0 1.2.9 2.4 1 2.6.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3z"/></svg></i><span>WhatsApp us</span></a>
+<a class="wa" href="${WA}" aria-label="WhatsApp us"><i><svg viewBox="0 0 24 24"><path d="M12 2.2A9.7 9.7 0 0 0 3.7 16.9L2.3 21.8l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.1 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1c0 1.2.9 2.4 1 2.6.1.2 1.8 2.7 4.3 3.8 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1l-.5-.3z"/></svg></i><span>WhatsApp us</span></a>
 <script src="/assets/site.js?v=8" defer></script>
 </body>
 </html>
@@ -291,6 +291,15 @@ const POST = {
 };
 const { posts: NEW_POSTS, compare: COMPARE } = require('./posts.cjs')({ APP, DEMO, WA });
 const POSTS = [...NEW_POSTS, POST].sort((a, b) => b.date.localeCompare(a.date));
+// Accessible tables: scope on every column heading, and a caption (screen readers only) taken from the heading above.
+function tables(body) {
+  let h = '';
+  return body.replace(/<h[23][^>]*>([\s\S]*?)<\/h[23]>|<table>|<th>/g, (m, t) => {
+    if (t !== undefined) { h = t.replace(/<[^>]+>/g, ''); return m; }
+    if (m === '<th>') return '<th scope="col">';
+    return h ? `<table><caption class="sr">${h}</caption>` : m;
+  });
+}
 function blogIndex(topic) {
   const [top, ...rest] = POSTS;
   const card = `<a class="bcard rv" href="/blog/${top.slug}/"><div class="bcard__img" aria-hidden="true"><span>WhatsApp</span>${ICON('#fff', '#4169E1')}</div><div class="bcard__body"><span class="lbl">WhatsApp automation <em>Latest</em></span><h2>${esc(top.title)}</h2><p>${esc(top.desc)}</p><small>Chatberry Team · ${top.dateH} · ${top.read}</small><span class="arw">Read article ${ARROW}</span></div></a>
@@ -324,7 +333,7 @@ function blogPost(POST) {
   </section>
   <div class="doc wrap">
     <aside class="doc__toc"><b>On this page</b><ol>${toc}</ol></aside>
-    <article class="prose rv">${POST.body}</article>
+    <article class="prose rv">${tables(POST.body)}</article>
   </div>
   <section class="end end--p" aria-labelledby="e-h">
     <div class="end__glow" aria-hidden="true"></div>
@@ -369,7 +378,7 @@ function comparePage(c) {
   </section>
   <div class="doc wrap">
     <aside class="doc__toc"><b>On this page</b><ol>${toc}</ol><b>Other comparisons</b><ol>${COMPARE.filter(x => x !== c).map(x => `<li><a href="/compare/${x.slug}/">${esc(x.title)}</a></li>`).join('')}</ol></aside>
-    <article class="prose rv">${c.body}</article>
+    <article class="prose rv">${tables(c.body)}</article>
   </div>
   <section class="end end--p" aria-labelledby="e-h">
     <div class="end__glow" aria-hidden="true"></div>
@@ -389,7 +398,7 @@ function compareIndex() {
     </div>
   </section>
   <section class="blist wrap" aria-label="Comparisons">
-    <div class="bgrid">${COMPARE.map((c, i) => `<a class="bmini rv d${i % 3}" href="/compare/${c.slug}/"><small>Comparison</small><h3>${esc(c.title)}</h3><p>${esc(c.desc)}</p><span class="arw">Read ${ARROW}</span></a>`).join('')}</div>
+    <div class="bgrid">${COMPARE.map((c, i) => `<a class="bmini rv d${i % 3}" href="/compare/${c.slug}/"><small>Comparison</small><h2>${esc(c.title)}</h2><p>${esc(c.desc)}</p><span class="arw">Read ${ARROW}</span></a>`).join('')}</div>
     <p class="blist__more rv">Not sure what to look for? Read <a href="/blog/whatsapp-business-api-pricing-india/">how WhatsApp Business API pricing works in India</a>.</p>
   </section>
 </main>

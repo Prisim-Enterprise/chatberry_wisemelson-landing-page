@@ -1,0 +1,82 @@
+# Chatberry
+
+> Chatberry is a WhatsApp Business API platform with AI chatbots, a shared inbox, campaigns and CRM in one place, so every lead gets a reply. Start free.
+
+## Products
+
+- [WhatsApp AI Chatbot and AI Agents](https://chatberrywisemelson-landing-page.vercel.app/products/ai-agents/): WhatsApp AI agents that answer customers in seconds, qualify leads, book appointments and hand over to your team when a person is needed. Try it free.
+- [WhatsApp Analytics and Business Reports](https://chatberrywisemelson-landing-page.vercel.app/products/analytics-bi/): See campaign, conversation, sales and team performance in one place, with dashboards and AI insights that tell you what to do next. Book a demo.
+- [Business Score – Visitor and Funnel Tracking](https://chatberrywisemelson-landing-page.vercel.app/products/business-score/): Track visits, clicks, form drop-offs, product views, carts and conversions on your pages, and turn visitor behaviour into clear next steps.
+- [WhatsApp Marketing Campaigns and Broadcasts](https://chatberrywisemelson-landing-page.vercel.app/products/campaigns/): Send WhatsApp broadcast campaigns to the right audience, schedule them, track delivery, reads and replies, and use the results to plan the next one.
+- [Chatberry Meet – Team Chat and Video Meetings](https://chatberrywisemelson-landing-page.vercel.app/products/chatberry-meet/): Team chat, voice calls, video meetings, online classes and webinars in one workspace, connected to your customer conversations in Chatberry.
+- [WhatsApp CRM – Customer OS](https://chatberrywisemelson-landing-page.vercel.app/products/customer-os/): A WhatsApp CRM shaped around your business: custom records, a full view of every customer, workflows and AI, all in one place. Book a free demo.
+- [WhatsApp Drip Campaigns and Journeys](https://chatberrywisemelson-landing-page.vercel.app/products/drip-marketing/): Automated WhatsApp drip campaigns that react to what each customer does, with AI insights and journey analytics that show where people drop off.
+- [WhatsApp Integrations – CRM, Payments, Store](https://chatberrywisemelson-landing-page.vercel.app/products/integrations/): Connect WhatsApp to your CRM, store, payments, calendar and business apps, and use APIs, webhooks and workflows to act on the data automatically.
+- [AI Knowledge Base for Your WhatsApp Chatbot](https://chatberrywisemelson-landing-page.vercel.app/products/knowledge-base/): Teach your WhatsApp chatbot from your documents, website, FAQs and business data so it answers customers accurately and stays up to date.
+- [MCP Server – AI Assistants Inside Chatberry](https://chatberrywisemelson-landing-page.vercel.app/products/mcp/): Connect Claude or any MCP-compatible AI assistant to Chatberry to build templates and workflows, analyse data and act on your WhatsApp business.
+- [Shared Team Inbox – WhatsApp, Instagram, Web](https://chatberrywisemelson-landing-page.vercel.app/products/omnichannel/): One shared inbox for WhatsApp, Instagram and website chat, with full customer context, assignments and notes so your team never misses a message.
+- [Second Brain – AI Assistant for Your Business](https://chatberrywisemelson-landing-page.vercel.app/products/second-brain/): An AI assistant that remembers tasks, promises and follow-ups from your customer chats, reminds your team and moves work forward. Try Chatberry free.
+- [Team Management – Roles and Chat Routing](https://chatberrywisemelson-landing-page.vercel.app/products/team-management/): Set roles, permissions and departments, route WhatsApp chats to the right person and balance workloads across your team. See how Chatberry works.
+- [WhatsApp Ticketing and Helpdesk System](https://chatberrywisemelson-landing-page.vercel.app/products/ticketing/): Turn WhatsApp support chats into tickets, route them to the right team, automate follow-ups and track every issue until it is resolved.
+- [Business Calling and AI Voice Agents](https://chatberrywisemelson-landing-page.vercel.app/products/voice-calling/): Make and take business calls, let AI voice agents handle routine calls, and link every call outcome to your workflows and customer records.
+- [WhatsApp Forms, Booking Pages and Mini-Apps](https://chatberrywisemelson-landing-page.vercel.app/products/webviews/): Build forms, booking flows, landing pages and mini-apps with AI, share them inside WhatsApp chats and campaigns, and publish them in minutes.
+- [WhatsApp Workflow Automation Builder](https://chatberrywisemelson-landing-page.vercel.app/products/workflow-orchestration/): Automate how your business runs with a visual builder: triggers, conditions, AI steps, approvals, APIs and webhooks, connected to WhatsApp and more.
+
+## Solutions
+
+- [AI Lead Qualification on WhatsApp](https://chatberrywisemelson-landing-page.vercel.app/solutions/ai-lead-qualification/): Qualify leads automatically with AI conversations on WhatsApp: capture budget and timeline, tag hot and cold prospects, and send sales the best ones.
+- [Customer Engagement Analytics and Insights](https://chatberrywisemelson-landing-page.vercel.app/solutions/analytics/): Understand campaigns, customer engagement and team performance in one view, with AI insights that suggest your next step. See it on a free demo.
+- [Bulk WhatsApp Campaign Management](https://chatberrywisemelson-landing-page.vercel.app/solutions/campaign-management/): Send bulk WhatsApp campaigns the right way: approved templates, drip sequences, behaviour-based retargeting and clear results for every message.
+- [AI Content for WhatsApp Templates and Replies](https://chatberrywisemelson-landing-page.vercel.app/solutions/content-engine/): Turn your business knowledge into WhatsApp templates, quick replies and campaign messages with AI, and keep them consistent across your team.
+- [Custom WhatsApp Business Solutions](https://chatberrywisemelson-landing-page.vercel.app/solutions/custom-solutions/): Build custom WhatsApp business solutions by combining Chatberry modules with your own logic, screens and services. Talk to Prisim about your idea.
+- [Interactive Customer Journeys on WhatsApp](https://chatberrywisemelson-landing-page.vercel.app/solutions/customer-journeys/): Build interactive pages with AI, share them inside WhatsApp chats and campaigns, and see exactly how customers use them to choose, book or buy.
+- [WhatsApp Customer Support Software](https://chatberrywisemelson-landing-page.vercel.app/solutions/customer-support/): Support customers on WhatsApp with AI answers, smooth hand-off to your team, a shared inbox, full customer history and support analytics.
+- [Department Management for Customer Teams](https://chatberrywisemelson-landing-page.vercel.app/solutions/department-management/): Create departments, assign people and modules, route WhatsApp chats by team and control access across your business, all from one Chatberry account.
+- [WhatsApp Lead Capture from Every Source](https://chatberrywisemelson-landing-page.vercel.app/solutions/lead-capture/): Capture leads from your website, ads, QR codes, WhatsApp, Instagram, links and forms into one place, and reply to every new enquiry in seconds.
+- [Lead Engagement Across WhatsApp and Instagram](https://chatberrywisemelson-landing-page.vercel.app/solutions/lead-engagement/): Manage WhatsApp, Instagram, website chat and form leads in one shared inbox, with AI that drafts replies so your team responds faster.
+- [WhatsApp Lead Management and Sales Pipeline](https://chatberrywisemelson-landing-page.vercel.app/solutions/lead-management/): Organise WhatsApp leads in a sales pipeline, track follow-ups, see every salesperson’s progress and make sure no enquiry is ever forgotten.
+- [WhatsApp Lead Nurturing and Follow-ups](https://chatberrywisemelson-landing-page.vercel.app/solutions/lead-nurturing/): Nurture leads on WhatsApp with scheduled follow-ups, useful content and behaviour-based journeys that guide them from first interest to purchase.
+- [Media Library and AI Image Generator](https://chatberrywisemelson-landing-page.vercel.app/solutions/media-library/): Store and reuse images, videos and documents for your WhatsApp campaigns and replies, and create new on-brand images with AI in seconds.
+- [Team Collaboration for Customer Teams](https://chatberrywisemelson-landing-page.vercel.app/solutions/team-collaboration/): Team chat, tasks, time tracking, activity insights and access control in one workspace, so sales and support work together on every customer.
+- [Customer Ticket Management on WhatsApp](https://chatberrywisemelson-landing-page.vercel.app/solutions/ticket-management/): Create tickets from WhatsApp chats, assign them to the right team, automate follow-ups and track resolution times and support performance.
+- [WhatsApp API Workflows for Developers](https://chatberrywisemelson-landing-page.vercel.app/solutions/workflow-development/): Build custom WhatsApp workflows with APIs, webhooks, triggers, custom code and AI steps in a visual environment made for developers who build.
+
+## Industries
+
+- [WhatsApp Chatbot for Schools and Colleges](https://chatberrywisemelson-landing-page.vercel.app/industries/education/): Answer admission enquiries instantly, send fee reminders and parent updates, and manage every student lead on WhatsApp for schools, colleges and coaching.
+- [WhatsApp Chatbot for Hotels and Restaurants](https://chatberrywisemelson-landing-page.vercel.app/industries/hospitality/): Answer guest enquiries, take bookings, send check-in details and offers, and collect reviews on WhatsApp for hotels, resorts and restaurants.
+- [WhatsApp for Manufacturers and Distributors](https://chatberrywisemelson-landing-page.vercel.app/industries/manufacturing-distribution/): Take dealer orders, share catalogues, send payment reminders and coordinate your team on WhatsApp, built for manufacturers and distributors.
+- [WhatsApp Chatbot for Real Estate](https://chatberrywisemelson-landing-page.vercel.app/industries/real-estate/): Reply to property enquiries in seconds, qualify buyers by budget and timeline, book site visits and send reminders on WhatsApp. Built for real estate.
+
+## Bengaluru
+
+- [WhatsApp Chatbot for Real Estate in Bangalore](https://chatberrywisemelson-landing-page.vercel.app/bangalore/whatsapp-chatbot-for-real-estate/): Answer property enquiries in seconds, qualify buyers by budget and BHK, and book site visits on WhatsApp. Built for Bengaluru builders and brokers.
+- [WhatsApp for Distributors in Bangalore](https://chatberrywisemelson-landing-page.vercel.app/bangalore/whatsapp-for-distributors/): Take dealer orders, share price lists and send payment reminders on WhatsApp. For Bengaluru manufacturers, wholesalers and distributors across Karnataka.
+- [WhatsApp for Hotels and Restaurants, Bangalore](https://chatberrywisemelson-landing-page.vercel.app/bangalore/whatsapp-for-hotels-and-restaurants/): Take table and room bookings on WhatsApp, send guest details automatically, collect Google reviews and bring diners back. For Bengaluru hospitality.
+- [WhatsApp for Schools and Colleges in Bangalore](https://chatberrywisemelson-landing-page.vercel.app/bangalore/whatsapp-for-schools-and-colleges/): Answer admission enquiries 24×7, send fee reminders and keep parents updated on WhatsApp. For Bengaluru schools, colleges and coaching centres.
+- [WhatsApp Business API Provider in Bangalore](https://chatberrywisemelson-landing-page.vercel.app/whatsapp-business-api-bangalore/): Set up the WhatsApp Business API, an AI chatbot and CRM for your Bengaluru business with Prisim’s local team. Book a free demo at our office or online.
+- [WhatsApp Business API in Yeshwanthpur, Bangalore](https://chatberrywisemelson-landing-page.vercel.app/whatsapp-business-api-yeshwanthpur/): WhatsApp Business API, AI chatbot and CRM set up by Prisim, minutes from Yeshwanthpur. Serving Peenya, Malleshwaram and Rajajinagar. Visit us or book a demo.
+
+## Comparisons
+
+- [Compare WhatsApp Business Tools](https://chatberrywisemelson-landing-page.vercel.app/compare/): Compare Chatberry with Wati, AiSensy and Interakt: what each WhatsApp Business API platform offers, the questions to ask, and how to choose the right one.
+- [Chatberry vs AiSensy: Compare WhatsApp Tools](https://chatberrywisemelson-landing-page.vercel.app/compare/chatberry-vs-aisensy/): Chatberry vs AiSensy compared: broadcasts and campaigns on both, plus where Chatberry adds CRM, AI agents, ticketing and local Bengaluru support.
+- [Chatberry vs Interakt: Which One to Choose](https://chatberrywisemelson-landing-page.vercel.app/compare/chatberry-vs-interakt/): Chatberry vs Interakt compared: shared inbox and WhatsApp commerce on both, and where Chatberry adds a full CRM, AI agents, ticketing and local support.
+- [Chatberry vs Wati: Compare WhatsApp Tools](https://chatberrywisemelson-landing-page.vercel.app/compare/chatberry-vs-wati/): Chatberry vs Wati compared: what both WhatsApp Business API platforms offer, where Chatberry differs with CRM, AI agents and local support, and how to choose.
+
+## Blog
+
+- [WhatsApp Automation Blog](https://chatberrywisemelson-landing-page.vercel.app/blog/): Practical guides on WhatsApp marketing, AI chatbots and automation for growing businesses in India, written by the Chatberry team at Prisim.
+- [WhatsApp Automation: A Beginner’s Guide](https://chatberrywisemelson-landing-page.vercel.app/blog/getting-started-with-whatsapp-automation/): A practical starting plan for WhatsApp automation: which conversations to automate first, how templates and sessions work, and how to tell if it is working.
+- [WhatsApp Business API Pricing in India (2026)](https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-business-api-pricing-india/): How WhatsApp Business API pricing works in India: per-message charges, marketing vs utility rates, free service replies, GST, and a worked monthly example.
+- [WhatsApp for Hotels and Restaurants: A Guide](https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-for-hotels-and-restaurants/): How hotels and restaurants use WhatsApp to take bookings, send guest information automatically, collect Google reviews and bring past guests back.
+- [WhatsApp for Real Estate: A Practical Guide](https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-for-real-estate/): A practical WhatsApp playbook for builders and brokers: instant replies to property enquiries, buyer qualification, site-visit booking and follow-ups.
+- [WhatsApp for Schools: Admissions and Parents](https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-for-schools/): How schools, colleges and coaching centres use WhatsApp for admission enquiries, fee reminders and parent updates, without overloading the front office.
+- [WhatsApp Ordering for Distributors: A Guide](https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-ordering-for-distributors/): How manufacturers and distributors take dealer orders, share price lists, send payment reminders and coordinate field teams on WhatsApp.
+
+## Company
+
+- [Partner Program – Resell Chatberry](https://chatberrywisemelson-landing-page.vercel.app/partners/): Join the Chatberry partner program as an agency, consultant, reseller or developer, and deliver WhatsApp automation to your clients with Prisim.
+- [Privacy Policy](https://chatberrywisemelson-landing-page.vercel.app/privacy-policy/): How Prisim collects, uses, stores and protects personal data when you use Chatberry, including WhatsApp messages, contacts and your rights under Indian law.
+- [Cancellation and Refund Policy](https://chatberrywisemelson-landing-page.vercel.app/refund-policy/): How to cancel a Chatberry subscription and when Prisim gives refunds: eligibility, what is not refundable, how to request a refund and how long it takes.
+- [Terms and Conditions](https://chatberrywisemelson-landing-page.vercel.app/terms-of-service/): The terms and conditions for using Chatberry, offered by Prisim: your account, acceptable use of WhatsApp messaging, payments, liability and how to reach us.

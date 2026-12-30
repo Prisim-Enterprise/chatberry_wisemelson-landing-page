@@ -5,7 +5,7 @@
 //
 // Adds to every page: the canonical link, og:url, the share image (og:image / twitter:image)
 // and structured data for Google (Organization, WebSite, SoftwareApplication, BreadcrumbList,
-// FAQPage and BlogPosting). Also writes sitemap.xml and robots.txt.
+// FAQPage and BlogPosting). Also writes sitemap.xml, robots.txt and llms.txt.
 // Safe to run again with a new address: it replaces what it added before.
 // Run it again after `node scripts/site/build.cjs`, because the build rewrites the pages.
 const fs = require('fs'), path = require('path');
@@ -19,6 +19,8 @@ const SITE = arg;
 const root = path.resolve(__dirname, '..');
 const SKIP_DIRS = new Set(['archive', 'node_modules', '.git', '.vercel', 'scripts', 'public', 'assets']);
 const NOT_LISTED = ['coming-soon/'];
+// Pages that repeat another page: they stay online but point search engines to the original.
+const CANONICAL = { '/blog/topic/whatsapp-api/': '/blog/' };
 const WA = 'https://wa.me/918147715267';
 
 const pages = [];
@@ -41,13 +43,14 @@ const LOCAL = { '@type': 'LocalBusiness', '@id': SITE + '/#office', name: 'Prisi
   parentOrganization: { '@id': SITE + '/#org' } };
 
 const today = new Date().toISOString().slice(0, 10);
-const listed = [];
+const listed = [], summary = [];
 for (const rel of pages) {
   if (rel === '404.html') continue;
   const file = path.join(root, rel);
   let s = fs.readFileSync(file, 'utf8');
   const route = rel === 'index.html' ? '/' : '/' + rel.replace(/index\.html$/, '');
   const url = SITE + route;
+  const canonical = SITE + (CANONICAL[route] || route);
   const img = SITE + '/public/assets/img/' + (rel.startsWith('blog/') ? 'og-blog.png' : 'og-site.png');
 
   // remove what an earlier run added
@@ -92,8 +95,8 @@ for (const rel of pages) {
 
   const tags = [
     '<!-- site-url -->',
-    `<link rel="canonical" href="${url}">`,
-    `<meta property="og:url" content="${url}">`,
+    `<link rel="canonical" href="${canonical}">`,
+    `<meta property="og:url" content="${canonical}">`,
     `<meta property="og:image" content="${img}">`,
     '<meta property="og:image:width" content="1200">',
     '<meta property="og:image:height" content="630">',
@@ -105,7 +108,7 @@ for (const rel of pages) {
   fs.writeFileSync(file, s);
 
   const noindex = /<meta name="robots" content="[^"]*noindex/.test(s);
-  if (!noindex && !NOT_LISTED.some(d => rel.startsWith(d))) listed.push(url);
+  if (!noindex && !NOT_LISTED.some(d => rel.startsWith(d)) && !CANONICAL[route]) { listed.push(url); summary.push({ route, url, title: text(title), desc: text(desc) }); }
 }
 
 // feed links need full addresses too
@@ -119,5 +122,13 @@ fs.writeFileSync(path.join(root, 'sitemap.xml'),
   '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
   listed.map(u => `  <url><loc>${u}</loc><lastmod>${today}</lastmod></url>`).join('\n') + '\n</urlset>\n');
 fs.writeFileSync(path.join(root, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+
+// llms.txt: a plain list of the pages for AI assistants
+const SECTIONS = [['Products', /^\/products\//], ['Solutions', /^\/solutions\//], ['Industries', /^\/industries\//], ['Bengaluru', /bangalore|yeshwanthpur/], ['Comparisons', /^\/compare\//], ['Blog', /^\/blog\//], ['Company', /./]];
+const home = summary.find(p => p.route === '/');
+const groups = SECTIONS.map(([n]) => [n, []]);
+summary.filter(p => p !== home).sort((a, b) => a.route.localeCompare(b.route)).forEach(p => groups[SECTIONS.findIndex(([, re]) => re.test(p.route))][1].push(p));
+fs.writeFileSync(path.join(root, 'llms.txt'), `# Chatberry\n\n> ${home.desc}\n\n` +
+  groups.filter(([, l]) => l.length).map(([n, l]) => `## ${n}\n\n` + l.map(p => `- [${p.title.replace(/\s*\|\s*Chatberry$/, '')}](${p.url}): ${p.desc}`).join('\n')).join('\n\n') + '\n');
 
 console.log(`Updated ${pages.length} pages for ${SITE}; sitemap lists ${listed.length} pages.`);

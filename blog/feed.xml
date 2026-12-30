@@ -2,13 +2,13 @@
 <rss version="2.0">
   <channel>
     <title>Chatberry Blog</title>
-    <link>/blog/</link>
+    <link>https://chatberrywisemelson-landing-page.vercel.app/blog/</link>
     <description>Practical guides on WhatsApp, AI and automation for growing businesses.</description>
     <language>en-in</language>
     <item>
       <title>WhatsApp Business API pricing in India, explained</title>
-      <link>/blog/whatsapp-business-api-pricing-india/</link>
-      <guid>/blog/whatsapp-business-api-pricing-india/</guid>
+      <link>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-business-api-pricing-india/</link>
+      <guid>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-business-api-pricing-india/</guid>
       <pubDate>Sat, 05 Dec 2026 03:30:00 GMT</pubDate>
       <description>How WhatsApp Business API pricing works in India: per-message charges, marketing vs utility rates, free service replies, GST, and a worked monthly example.</description>
       <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[
@@ -77,8 +77,8 @@
     </item>
     <item>
       <title>How real estate teams use WhatsApp to get more site visits</title>
-      <link>/blog/whatsapp-for-real-estate/</link>
-      <guid>/blog/whatsapp-for-real-estate/</guid>
+      <link>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-for-real-estate/</link>
+      <guid>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-for-real-estate/</guid>
       <pubDate>Sat, 05 Dec 2026 03:30:00 GMT</pubDate>
       <description>A practical WhatsApp playbook for builders and brokers: instant replies to property enquiries, buyer qualification, site-visit booking and follow-ups.</description>
       <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[
@@ -121,8 +121,8 @@
     </item>
     <item>
       <title>WhatsApp for schools: admissions, fees and parent updates</title>
-      <link>/blog/whatsapp-for-schools/</link>
-      <guid>/blog/whatsapp-for-schools/</guid>
+      <link>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-for-schools/</link>
+      <guid>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-for-schools/</guid>
       <pubDate>Sat, 05 Dec 2026 03:30:00 GMT</pubDate>
       <description>How schools, colleges and coaching centres use WhatsApp for admission enquiries, fee reminders and parent updates, without overloading the front office.</description>
       <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[
@@ -161,8 +161,8 @@
     </item>
     <item>
       <title>WhatsApp for hotels and restaurants: bookings, guests and reviews</title>
-      <link>/blog/whatsapp-for-hotels-and-restaurants/</link>
-      <guid>/blog/whatsapp-for-hotels-and-restaurants/</guid>
+      <link>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-for-hotels-and-restaurants/</link>
+      <guid>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-for-hotels-and-restaurants/</guid>
       <pubDate>Sat, 05 Dec 2026 03:30:00 GMT</pubDate>
       <description>How hotels and restaurants use WhatsApp to take bookings, send guest information automatically, collect Google reviews and bring past guests back.</description>
       <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[
@@ -197,8 +197,8 @@
     </item>
     <item>
       <title>WhatsApp ordering for distributors and manufacturers</title>
-      <link>/blog/whatsapp-ordering-for-distributors/</link>
-      <guid>/blog/whatsapp-ordering-for-distributors/</guid>
+      <link>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-ordering-for-distributors/</link>
+      <guid>https://chatberrywisemelson-landing-page.vercel.app/blog/whatsapp-ordering-for-distributors/</guid>
       <pubDate>Sat, 05 Dec 2026 03:30:00 GMT</pubDate>
       <description>How manufacturers and distributors take dealer orders, share price lists, send payment reminders and coordinate field teams on WhatsApp.</description>
       <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[
@@ -234,8 +234,8 @@
     </item>
     <item>
       <title>WhatsApp automation for beginners: what to automate first</title>
-      <link>/blog/getting-started-with-whatsapp-automation/</link>
-      <guid>/blog/getting-started-with-whatsapp-automation/</guid>
+      <link>https://chatberrywisemelson-landing-page.vercel.app/blog/getting-started-with-whatsapp-automation/</link>
+      <guid>https://chatberrywisemelson-landing-page.vercel.app/blog/getting-started-with-whatsapp-automation/</guid>
       <pubDate>Mon, 19 Oct 2026 03:30:00 GMT</pubDate>
       <description>A practical starting plan for WhatsApp automation: which conversations to automate first, how templates and sessions work, and how to tell if it is working.</description>
       <content:encoded xmlns:content="http://purl.org/rss/1.0/modules/content/"><![CDATA[

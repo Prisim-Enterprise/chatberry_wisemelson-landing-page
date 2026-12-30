@@ -18,7 +18,7 @@ Every push to `main` redeploys the site.
 
 ## After the first deploy
 
-Set the site's final address. This adds canonical links, link previews (WhatsApp, LinkedIn), structured data for Google, `sitemap.xml` and the Sitemap line in `robots.txt`:
+Set the site's final address. This adds canonical links, link previews (WhatsApp, LinkedIn), structured data for Google, `sitemap.xml`, `llms.txt` and the Sitemap line in `robots.txt`:
 
 ```
 node scripts/set-site-url.cjs https://your-final-address
@@ -50,7 +50,7 @@ Then open http://localhost:4321.
 | `privacy-policy/`, `terms-of-service/` | Legal pages. Edit the text inside `<article>` directly; the build keeps it |
 | `assets/` | Logo, icons and favicons |
 | `public/assets/img/` | Share images for link previews |
-| `scripts/set-site-url.cjs` | Adds the site address, share tags and structured data to every page, and writes `sitemap.xml` |
+| `scripts/set-site-url.cjs` | Adds the site address, share tags and structured data to every page, and writes `sitemap.xml`, `robots.txt` and `llms.txt` |
 
 ## Changing page text
 
